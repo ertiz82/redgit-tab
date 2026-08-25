@@ -37,8 +37,8 @@
     }
   ],
   "post_install": [
-    "Run 'rg github status' to verify connection",
-    "Run 'rg github repos' to list your repositories"
+    "Run 'rgt github status' to verify connection",
+    "Run 'rgt github repos' to list your repositories"
   ],
   "links": {
     "tokens": "https://github.com/settings/tokens",

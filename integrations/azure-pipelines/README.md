@@ -13,7 +13,7 @@ Manage pipelines, trigger builds, view status and logs.
 ## Installation
 
 ```bash
-rg install azure-pipelines
+rgt install azure-pipelines
 ```
 
 ## Setup
@@ -46,60 +46,60 @@ active:
 
 ```bash
 # List pipeline definitions
-rg azure-pipelines pipelines
+rgt azure-pipelines pipelines
 
 # List recent builds
-rg azure-pipelines builds
+rgt azure-pipelines builds
 
 # List builds for branch
-rg azure-pipelines builds --branch main
+rgt azure-pipelines builds --branch main
 
 # Show build details
-rg azure-pipelines build 12345
+rgt azure-pipelines build 12345
 ```
 
 ### Trigger
 
 ```bash
 # Trigger default pipeline
-rg azure-pipelines trigger
+rgt azure-pipelines trigger
 
 # Trigger specific pipeline
-rg azure-pipelines trigger --pipeline 123
+rgt azure-pipelines trigger --pipeline 123
 
 # Trigger on specific branch
-rg azure-pipelines trigger --branch feature/test
+rgt azure-pipelines trigger --branch feature/test
 
 # Trigger with parameters
-rg azure-pipelines trigger --param environment=staging
+rgt azure-pipelines trigger --param environment=staging
 ```
 
 ### Timeline
 
 ```bash
 # Show stages/jobs for a build
-rg azure-pipelines timeline 12345
+rgt azure-pipelines timeline 12345
 ```
 
 ### Logs
 
 ```bash
 # View build logs
-rg azure-pipelines logs 12345
+rgt azure-pipelines logs 12345
 ```
 
 ### Retry
 
 ```bash
 # Rebuild a pipeline
-rg azure-pipelines retry 12345
+rgt azure-pipelines retry 12345
 ```
 
 ### Cancel
 
 ```bash
 # Cancel a running build
-rg azure-pipelines cancel 12345
+rgt azure-pipelines cancel 12345
 ```
 
 ## Status Icons
@@ -126,7 +126,7 @@ parameters:
 
 Trigger with parameters:
 ```bash
-rg azure-pipelines trigger --param environment=prod
+rgt azure-pipelines trigger --param environment=prod
 ```
 
 ## Environment Variables

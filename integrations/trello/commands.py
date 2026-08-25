@@ -2,13 +2,13 @@
 Trello CLI commands for RedGit.
 
 Commands:
-- rg trello boards    : List boards
-- rg trello lists     : List board lists
-- rg trello issues    : List my cards
-- rg trello team      : List board members
-- rg trello create    : Create a new card
-- rg trello move      : Move card to list
-- rg trello assign    : Assign card to member
+- rgt trello boards    : List boards
+- rgt trello lists     : List board lists
+- rgt trello issues    : List my cards
+- rgt trello team      : List board members
+- rgt trello create    : Create a new card
+- rgt trello move      : Move card to list
+- rgt trello assign    : Assign card to member
 """
 
 import typer
@@ -38,7 +38,7 @@ def _get_trello():
 
     if not trello:
         console.print("[red]Trello integration not configured.[/red]")
-        console.print("[dim]Run 'rg install trello' to set up[/dim]")
+        console.print("[dim]Run 'rgt install trello' to set up[/dim]")
         raise typer.Exit(1)
 
     return trello
@@ -218,7 +218,7 @@ def move_card(
         console.print(f"[green]Moved to {list_name}[/green]")
     else:
         console.print("[red]Failed to move card.[/red]")
-        console.print("[dim]Use 'rg trello lists' to see available lists[/dim]")
+        console.print("[dim]Use 'rgt trello lists' to see available lists[/dim]")
         raise typer.Exit(1)
 
 
@@ -337,7 +337,7 @@ def add_label(
 
     if not label_id:
         console.print(f"[red]Label not found.[/red]")
-        console.print("[dim]Use 'rg trello labels' to see available labels[/dim]")
+        console.print("[dim]Use 'rgt trello labels' to see available labels[/dim]")
         raise typer.Exit(1)
 
     if trello.add_label(issue_key, label_id):

@@ -13,7 +13,7 @@ Semantic versioning management for projects with automatic file updates and git 
 ## Installation
 
 ```bash
-rg install version
+rgt install version
 ```
 
 ## Commands
@@ -21,56 +21,56 @@ rg install version
 ### Show Current Version
 
 ```bash
-rg version show
+rgt version show
 ```
 
 ### Initialize Versioning
 
 ```bash
 # Interactive initialization
-rg version init
+rgt version init
 
 # Set specific initial version
-rg version init -v 1.0.0
+rgt version init -v 1.0.0
 ```
 
 ### Set Version
 
 ```bash
 # Set a specific version
-rg version set 1.2.0
+rgt version set 1.2.0
 
 # Set without updating project files
-rg version set 1.2.0 --no-update-files
+rgt version set 1.2.0 --no-update-files
 ```
 
 ### Release New Version
 
 ```bash
 # Bump patch version (0.1.0 -> 0.1.1)
-rg version release patch
+rgt version release patch
 
 # Bump minor version (0.1.1 -> 0.2.0)
-rg version release minor
+rgt version release minor
 
 # Bump major version (0.2.0 -> 1.0.0)
-rg version release major
+rgt version release major
 
 # Release without creating git tag
-rg version release patch --no-tag
+rgt version release patch --no-tag
 
 # Release and push tag to remote
-rg version release minor --push
+rgt version release minor --push
 
 # Release without changelog generation
-rg version release patch --no-changelog
+rgt version release patch --no-changelog
 ```
 
 ### List Version History
 
 ```bash
 # List all version tags
-rg version list
+rgt version list
 ```
 
 ## Supported Version Files
@@ -114,11 +114,11 @@ When the changelog plugin is enabled, version releases automatically generate ch
 
 ```bash
 # Enable both plugins
-rg install version
-rg install changelog
+rgt install version
+rgt install changelog
 
 # Release will automatically generate changelog
-rg version release minor
+rgt version release minor
 ```
 
 The release command will:
@@ -130,14 +130,14 @@ The release command will:
 
 ```bash
 # Check current version
-rg version show
+rgt version show
 
 # Make your changes and commits
 git add .
 git commit -m "feat: add new feature"
 
 # Release new minor version
-rg version release minor --push
+rgt version release minor --push
 
 # This will:
 # - Bump 1.0.0 -> 1.1.0 in all version files

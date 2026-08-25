@@ -18,7 +18,7 @@ Send notifications to Teams channels and direct messages.
 ## Installation
 
 ```bash
-rg install msteams
+rgt install msteams
 ```
 
 ## Setup Options
@@ -69,11 +69,11 @@ From the **Overview** page, copy:
 
 ```bash
 # Install and configure
-rg install msteams
+rgt install msteams
 # Enter tenant_id and client_id when prompted
 
 # Authenticate
-rg msteams login
+rgt msteams login
 # Follow the device code flow in your browser
 ```
 
@@ -87,7 +87,7 @@ rg msteams login
 6. Copy the webhook URL
 
 ```bash
-rg install msteams
+rgt install msteams
 # Enter the webhook URL when prompted
 ```
 
@@ -97,57 +97,57 @@ rg install msteams
 
 ```bash
 # Login with Device Code Flow
-rg msteams login
+rgt msteams login
 
 # Check status
-rg msteams status
+rgt msteams status
 
 # Logout (clear tokens)
-rg msteams logout
+rgt msteams logout
 ```
 
 ### Discovery
 
 ```bash
 # List accessible teams
-rg msteams list
+rgt msteams list
 
 # List channels in a team
-rg msteams channels <team-id>
+rgt msteams channels <team-id>
 
 # List users (for DM targeting)
-rg msteams users
-rg msteams users --search "ali"
+rgt msteams users
+rgt msteams users --search "ali"
 ```
 
 ### Sending Messages
 
 ```bash
 # Send to default channel
-rg msteams send "Hello Teams!"
+rgt msteams send "Hello Teams!"
 
 # Send to specific channel
-rg msteams send "Build complete" --team <team-id> --channel <channel-id>
+rgt msteams send "Build complete" --team <team-id> --channel <channel-id>
 
 # Send direct message
-rg msteams send "PR ready for review" --email user@company.com
+rgt msteams send "PR ready for review" --email user@company.com
 
 # Set default channel
-rg msteams set-default --team <team-id> --channel <channel-id>
+rgt msteams set-default --team <team-id> --channel <channel-id>
 ```
 
-### Notifications (via rg notify)
+### Notifications (via rgt notify)
 
 ```bash
 # Simple message
-rg notify "Deployment complete"
+rgt notify "Deployment complete"
 
 # With level (changes color)
-rg notify "Tests passed" --level success
-rg notify "Build failed" --level error
+rgt notify "Tests passed" --level success
+rgt notify "Build failed" --level error
 
 # With title
-rg notify "Version 2.0 deployed" --title "Production Deploy"
+rgt notify "Version 2.0 deployed" --title "Production Deploy"
 ```
 
 ## Configuration
@@ -160,9 +160,9 @@ integrations:
     # Graph API (full features)
     tenant_id: "your-tenant-id"
     client_id: "your-client-id"
-    access_token: "..."      # Set by rg msteams login
-    refresh_token: "..."     # Set by rg msteams login
-    default_team_id: "..."   # Set by rg msteams set-default
+    access_token: "..."      # Set by rgt msteams login
+    refresh_token: "..."     # Set by rgt msteams login
+    default_team_id: "..."   # Set by rgt msteams set-default
     default_channel_id: "..."
     # Webhook (simple mode)
     webhook_url: "https://outlook.office.com/webhook/..."
@@ -192,7 +192,7 @@ active:
 - API permissions not granted. Check Step 3 in Graph API setup.
 
 ### "Not authenticated"
-- Run `rg msteams login` to authenticate
+- Run `rgt msteams login` to authenticate
 
 ### Webhook messages not appearing
 - Verify webhook URL is correct

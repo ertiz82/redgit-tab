@@ -37,7 +37,7 @@
     }
   ],
   "post_install": [
-    "Run 'rg sourceforge status' to verify connection",
+    "Run 'rgt sourceforge status' to verify connection",
     "Ensure SSH key is added to SourceForge account"
   ],
   "links": {

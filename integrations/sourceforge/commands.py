@@ -2,10 +2,10 @@
 SourceForge CLI commands for RedGit.
 
 Commands:
-- rg sourceforge status   : Show connection status
-- rg sourceforge info     : Show repository info
-- rg sourceforge branches : List branches
-- rg sourceforge push     : Push current branch
+- rgt sourceforge status   : Show connection status
+- rgt sourceforge info     : Show repository info
+- rgt sourceforge branches : List branches
+- rgt sourceforge push     : Push current branch
 """
 
 import typer
@@ -35,7 +35,7 @@ def _get_sourceforge():
 
     if not sf:
         console.print("[red]SourceForge integration not configured.[/red]")
-        console.print("[dim]Run 'rg install sourceforge' to set up[/dim]")
+        console.print("[dim]Run 'rgt install sourceforge' to set up[/dim]")
         raise typer.Exit(1)
 
     return sf

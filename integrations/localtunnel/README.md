@@ -16,7 +16,7 @@ Expose local ports to the internet via [localtunnel.me](https://theboroer.github
 npm install -g localtunnel
 
 # Install the integration
-rg install localtunnel
+rgt install localtunnel
 ```
 
 ## Configuration
@@ -30,13 +30,13 @@ rg install localtunnel
 
 ```bash
 # Start a tunnel
-rg tunnel start 8080
+rgt tunnel start 8080
 
 # Check status
-rg tunnel status
+rgt tunnel status
 
 # Stop the tunnel
-rg tunnel stop
+rgt tunnel stop
 ```
 
 ## Without Installing

@@ -37,8 +37,8 @@
     }
   ],
   "post_install": [
-    "Run 'rg jenkins status' to see build status",
-    "Run 'rg jenkins jobs' to list available jobs"
+    "Run 'rgt jenkins status' to see build status",
+    "Run 'rgt jenkins jobs' to list available jobs"
   ],
   "links": {
     "api_docs": "https://www.jenkins.io/doc/book/using/remote-access-api/"

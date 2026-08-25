@@ -12,7 +12,7 @@ Laravel framework-specific file grouping and commit prompts.
 ## Installation
 
 ```bash
-rg plugin install laravel
+rgt plugin install laravel
 ```
 
 ## How It Works

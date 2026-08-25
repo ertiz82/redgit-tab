@@ -13,7 +13,7 @@ Code hosting with MRs, branches, and repository management.
 ## Installation
 
 ```bash
-rg install gitlab
+rgt install gitlab
 ```
 
 ## Setup
@@ -44,45 +44,45 @@ active:
 
 ```bash
 # Show connection status
-rg gitlab status
+rgt gitlab status
 
 # List your projects
-rg gitlab projects
+rgt gitlab projects
 
 # Show project info
-rg gitlab info
+rgt gitlab info
 ```
 
 ### Merge Requests
 
 ```bash
 # List open MRs
-rg gitlab mrs
+rgt gitlab mrs
 
 # List all MRs
-rg gitlab mrs --state all
+rgt gitlab mrs --state all
 
 # Create MR from current branch
-rg gitlab mr "Add new feature"
+rgt gitlab mr "Add new feature"
 
 # Create MR with description
-rg gitlab mr "Add feature" --body "Description here"
+rgt gitlab mr "Add feature" --body "Description here"
 
 # Merge MR
-rg gitlab merge 123
+rgt gitlab merge 123
 ```
 
 ### Branches
 
 ```bash
 # List branches
-rg gitlab branches
+rgt gitlab branches
 
 # Create branch
-rg gitlab branch feature/new-feature
+rgt gitlab branch feature/new-feature
 
 # Delete branch
-rg gitlab delete-branch feature/old-branch
+rgt gitlab delete-branch feature/old-branch
 ```
 
 ## Self-Hosted GitLab

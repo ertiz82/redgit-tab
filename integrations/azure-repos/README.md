@@ -13,7 +13,7 @@ Code hosting with PRs, branches, and repository management on Azure DevOps.
 ## Installation
 
 ```bash
-rg install azure-repos
+rgt install azure-repos
 ```
 
 ## Setup
@@ -47,45 +47,45 @@ active:
 
 ```bash
 # Show connection status
-rg azure-repos status
+rgt azure-repos status
 
 # List projects
-rg azure-repos projects
+rgt azure-repos projects
 
 # List repositories
-rg azure-repos repos
+rgt azure-repos repos
 
 # Show repo info
-rg azure-repos info
+rgt azure-repos info
 ```
 
 ### Pull Requests
 
 ```bash
 # List active PRs
-rg azure-repos prs
+rgt azure-repos prs
 
 # List all PRs
-rg azure-repos prs --status all
+rgt azure-repos prs --status all
 
 # Create PR from current branch
-rg azure-repos pr "Add new feature"
+rgt azure-repos pr "Add new feature"
 
 # Complete (merge) PR
-rg azure-repos complete 123
+rgt azure-repos complete 123
 
 # Complete with squash
-rg azure-repos complete 123 --squash
+rgt azure-repos complete 123 --squash
 
 # Abandon PR
-rg azure-repos abandon 123
+rgt azure-repos abandon 123
 ```
 
 ### Branches
 
 ```bash
 # List branches
-rg azure-repos branches
+rgt azure-repos branches
 ```
 
 ## Auto-Detection

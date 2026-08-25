@@ -36,9 +36,9 @@
     }
   ],
   "post_install": [
-    "Run 'rg trello boards' to see your boards",
-    "Run 'rg trello lists' to see board columns",
-    "Run 'rg trello issues' to see your cards"
+    "Run 'rgt trello boards' to see your boards",
+    "Run 'rgt trello lists' to see board columns",
+    "Run 'rgt trello issues' to see your cards"
   ],
   "links": {
     "api_key": "https://trello.com/app-key",

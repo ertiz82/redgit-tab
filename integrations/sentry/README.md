@@ -4,7 +4,7 @@ Error tracking and monitoring integration with Sentry.
 
 ## Features
 
-- Automatic error-to-file matching during `rg propose`
+- Automatic error-to-file matching during `rgt propose`
 - Add `Fixes: SENTRY-XXX` references to commit messages
 - Link commits to Sentry issues
 - Auto-resolve errors on commit (optional)
@@ -14,7 +14,7 @@ Error tracking and monitoring integration with Sentry.
 ## Installation
 
 ```bash
-rg install sentry
+rgt install sentry
 ```
 
 ## Configuration
@@ -45,7 +45,7 @@ active:
 
 ### Automatic Error Matching
 
-When you run `rg propose`, the integration:
+When you run `rgt propose`, the integration:
 
 1. Fetches unresolved errors from Sentry
 2. Matches error stacktraces against your changed files
@@ -53,7 +53,7 @@ When you run `rg propose`, the integration:
 4. Adds `Fixes: SENTRY-XXX` references to commit messages
 
 ```
-$ rg propose
+$ rgt propose
 
 🐛 Error Tracking
    Found 2 potential error fixes:
@@ -91,73 +91,73 @@ When `auto_resolve: true` is configured, linked errors are automatically marked 
 
 ```bash
 # List unresolved errors
-rg sentry list
+rgt sentry list
 
 # Filter by status
-rg sentry list --status resolved
-rg sentry list --status ignored
+rgt sentry list --status resolved
+rgt sentry list --status ignored
 
 # Filter by environment
-rg sentry list --env staging
+rgt sentry list --env staging
 
 # Limit results
-rg sentry list --limit 50
+rgt sentry list --limit 50
 ```
 
 ### Show Error Details
 
 ```bash
 # Basic details
-rg sentry show SENTRY-ABC123
+rgt sentry show SENTRY-ABC123
 
 # With recent events
-rg sentry show SENTRY-ABC123 --events
+rgt sentry show SENTRY-ABC123 --events
 
 # With full stacktrace
-rg sentry show SENTRY-ABC123 --stacktrace
+rgt sentry show SENTRY-ABC123 --stacktrace
 ```
 
 ### Link Commit to Error
 
 ```bash
 # Link current HEAD commit
-rg sentry link SENTRY-ABC123
+rgt sentry link SENTRY-ABC123
 
 # Link specific commit
-rg sentry link SENTRY-ABC123 --commit abc123def
+rgt sentry link SENTRY-ABC123 --commit abc123def
 ```
 
 ### Resolve Errors
 
 ```bash
 # Mark as resolved
-rg sentry resolve SENTRY-ABC123
+rgt sentry resolve SENTRY-ABC123
 
 # Mark as ignored
-rg sentry resolve SENTRY-ABC123 --status ignored
+rgt sentry resolve SENTRY-ABC123 --status ignored
 
 # Resolve in specific release
-rg sentry resolve SENTRY-ABC123 --release v1.2.3
+rgt sentry resolve SENTRY-ABC123 --release v1.2.3
 ```
 
 ### Project Status
 
 ```bash
 # Show error statistics
-rg sentry status
+rgt sentry status
 
 # Filter by environment
-rg sentry status --env production
+rgt sentry status --env production
 ```
 
 ### List Releases
 
 ```bash
 # Show recent releases
-rg sentry releases
+rgt sentry releases
 
 # Limit results
-rg sentry releases --limit 20
+rgt sentry releases --limit 20
 ```
 
 ## Matching Algorithm

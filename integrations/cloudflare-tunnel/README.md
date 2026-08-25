@@ -22,7 +22,7 @@ chmod +x cloudflared
 sudo mv cloudflared /usr/local/bin/
 
 # Install the integration
-rg install cloudflare-tunnel
+rgt install cloudflare-tunnel
 ```
 
 ## Configuration
@@ -35,13 +35,13 @@ rg install cloudflare-tunnel
 
 ```bash
 # Start a tunnel (quick tunnel - random URL)
-rg tunnel start 8080
+rgt tunnel start 8080
 
 # Check status
-rg tunnel status
+rgt tunnel status
 
 # Stop the tunnel
-rg tunnel stop
+rgt tunnel stop
 ```
 
 ## Quick Tunnels vs Named Tunnels

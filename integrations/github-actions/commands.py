@@ -2,10 +2,10 @@
 GitHub Actions CLI commands for RedGit.
 
 Commands:
-- rg github-actions status    : Show status overview
-- rg github-actions workflows : List workflows
-- rg github-actions runs      : List workflow runs
-- rg github-actions trigger   : Trigger a workflow
+- rgt github-actions status    : Show status overview
+- rgt github-actions workflows : List workflows
+- rgt github-actions runs      : List workflow runs
+- rgt github-actions trigger   : Trigger a workflow
 """
 
 import typer
@@ -35,7 +35,7 @@ def _get_github_actions():
 
     if not gha:
         console.print("[red]GitHub Actions integration not configured.[/red]")
-        console.print("[dim]Run 'rg install github-actions' to set up[/dim]")
+        console.print("[dim]Run 'rgt install github-actions' to set up[/dim]")
         raise typer.Exit(1)
 
     return gha

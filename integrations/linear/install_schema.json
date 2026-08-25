@@ -35,9 +35,9 @@
     }
   ],
   "post_install": [
-    "Run 'rg linear teams' to list available teams",
-    "Run 'rg linear issues' to see your active issues",
-    "Run 'rg linear status' to verify connection"
+    "Run 'rgt linear teams' to list available teams",
+    "Run 'rgt linear issues' to see your active issues",
+    "Run 'rgt linear status' to verify connection"
   ],
   "links": {
     "api_docs": "https://developers.linear.app/docs/graphql/working-with-the-graphql-api",

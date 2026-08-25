@@ -34,11 +34,11 @@
     "   Channel.ReadBasic.All, ChannelMessage.Send, ChatMessage.Send, Chat.Create",
     "3. Grant admin consent",
     "4. Enable 'Allow public client flows' in Authentication",
-    "5. Run: rg msteams login",
+    "5. Run: rgt msteams login",
     "",
     "WEBHOOK SETUP (Simple):",
     "- Just enter webhook URL above",
-    "- Test with: rg notify 'Hello from RedGit!'"
+    "- Test with: rgt notify 'Hello from RedGit!'"
   ],
   "links": {
     "graph_api_guide": "https://docs.microsoft.com/en-us/graph/api/resources/teams-api-overview",

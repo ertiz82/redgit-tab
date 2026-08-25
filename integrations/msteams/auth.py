@@ -2,7 +2,7 @@
 OAuth Device Code Flow for Microsoft Graph API.
 
 Implements the Device Code Flow which is ideal for CLI applications:
-1. User runs 'rg msteams login'
+1. User runs 'rgt msteams login'
 2. CLI displays a code and URL
 3. User opens browser, enters code, and authenticates
 4. CLI receives tokens automatically

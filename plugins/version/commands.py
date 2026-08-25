@@ -49,7 +49,7 @@ def show_cmd():
             for filepath, _ in files:
                 console.print(f"  [dim]- {filepath}[/dim]")
     else:
-        console.print("[yellow]No version found. Run 'rg version init' to set up versioning.[/yellow]")
+        console.print("[yellow]No version found. Run 'rgt version init' to set up versioning.[/yellow]")
 
 
 @version_app.command("init")
@@ -151,7 +151,7 @@ def release_cmd(
     # Get current version
     current = plugin.get_current_version()
     if not current:
-        console.print("[yellow]No version found. Run 'rg version init' first.[/yellow]")
+        console.print("[yellow]No version found. Run 'rgt version init' first.[/yellow]")
         raise typer.Exit(1)
 
     # Bump version
@@ -249,7 +249,7 @@ def current_cmd(
     # Get current version
     current = plugin.get_current_version()
     if not current:
-        console.print("[yellow]No version found. Run 'rg version init' first.[/yellow]")
+        console.print("[yellow]No version found. Run 'rgt version init' first.[/yellow]")
         raise typer.Exit(1)
 
     console.print(f"[cyan]Releasing current version: {current}[/cyan]")
@@ -374,10 +374,10 @@ def list_cmd():
         console.print("[red]Failed to list git tags.[/red]")
 
 
-# Shortcut app for 'rg release' with subcommands
+# Shortcut app for 'rgt release' with subcommands
 release_app = typer.Typer(
     name="release",
-    help="Shortcut for 'rg release' -> 'rg version release'",
+    help="Shortcut for 'rgt release' -> 'rgt version release'",
     invoke_without_command=True
 )
 

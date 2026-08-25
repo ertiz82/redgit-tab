@@ -12,7 +12,7 @@ Send notifications to Mattermost channels via Incoming Webhooks.
 ## Installation
 
 ```bash
-rg install mattermost
+rgt install mattermost
 ```
 
 ## Setup
@@ -44,15 +44,15 @@ active:
 
 ```bash
 # Simple message
-rg notify "Build completed successfully"
+rgt notify "Build completed successfully"
 
 # With title
-rg notify "Deployment finished" --title "Production Deploy"
+rgt notify "Deployment finished" --title "Production Deploy"
 
 # With level (changes attachment color)
-rg notify "Tests failed" --level error
-rg notify "Warning: disk space low" --level warning
-rg notify "Feature deployed" --level success
+rgt notify "Tests failed" --level error
+rgt notify "Warning: disk space low" --level warning
+rgt notify "Feature deployed" --level success
 ```
 
 ## Notification Levels

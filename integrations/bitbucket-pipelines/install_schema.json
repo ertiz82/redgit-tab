@@ -37,8 +37,8 @@
     }
   ],
   "post_install": [
-    "Run 'rg bitbucket-pipelines status' to see pipeline status",
-    "Run 'rg bitbucket-pipelines pipelines' to list pipelines"
+    "Run 'rgt bitbucket-pipelines status' to see pipeline status",
+    "Run 'rgt bitbucket-pipelines pipelines' to list pipelines"
   ],
   "links": {
     "app_passwords": "https://bitbucket.org/account/settings/app-passwords/",

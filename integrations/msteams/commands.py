@@ -2,13 +2,13 @@
 CLI commands for Microsoft Teams integration.
 
 Commands:
-    rg msteams login     - Authenticate with Device Code Flow
-    rg msteams logout    - Clear stored tokens
-    rg msteams status    - Show authentication status
-    rg msteams list      - List accessible teams
-    rg msteams channels  - List channels in a team
-    rg msteams users     - List users for DM targeting
-    rg msteams send      - Send a test message
+    rgt msteams login     - Authenticate with Device Code Flow
+    rgt msteams logout    - Clear stored tokens
+    rgt msteams status    - Show authentication status
+    rgt msteams list      - List accessible teams
+    rgt msteams channels  - List channels in a team
+    rgt msteams users     - List users for DM targeting
+    rgt msteams send      - Send a test message
 """
 
 import sys
@@ -135,7 +135,7 @@ def login_cmd(
 
     if not tenant_id or not client_id:
         typer.secho("MS Teams integration not configured.", fg=typer.colors.RED)
-        typer.echo("Run: rg install msteams")
+        typer.echo("Run: rgt install msteams")
         raise typer.Exit(1)
 
     typer.echo("\nAuthenticating with Microsoft Teams...")
@@ -215,7 +215,7 @@ def status_cmd():
 
     if not msteams_config.get("enabled"):
         typer.secho("Status: Not installed", fg=typer.colors.YELLOW)
-        typer.echo("Run: rg install msteams")
+        typer.echo("Run: rgt install msteams")
         return
 
     typer.echo("Enabled: Yes")
@@ -238,10 +238,10 @@ def status_cmd():
             typer.echo(f"User: {user.get('displayName')} ({user.get('mail')})")
         except Exception as e:
             typer.secho(f"Authentication: Invalid ({e})", fg=typer.colors.RED)
-            typer.echo("Run: rg msteams login")
+            typer.echo("Run: rgt msteams login")
     else:
         typer.secho("Authentication: Not authenticated", fg=typer.colors.YELLOW)
-        typer.echo("Run: rg msteams login")
+        typer.echo("Run: rgt msteams login")
 
     # Show defaults
     if msteams_config.get("default_team_id"):
@@ -256,7 +256,7 @@ def list_teams_cmd():
     client = _get_integration()
 
     if not client:
-        typer.secho("Not authenticated. Run: rg msteams login", fg=typer.colors.RED)
+        typer.secho("Not authenticated. Run: rgt msteams login", fg=typer.colors.RED)
         raise typer.Exit(1)
 
     typer.echo("\nAccessible Teams:")
@@ -280,13 +280,13 @@ def list_teams_cmd():
 
 @msteams_app.command("channels")
 def list_channels_cmd(
-    team_id: str = typer.Argument(..., help="Team ID (from 'rg msteams list')")
+    team_id: str = typer.Argument(..., help="Team ID (from 'rgt msteams list')")
 ):
     """List channels in a team."""
     client = _get_integration()
 
     if not client:
-        typer.secho("Not authenticated. Run: rg msteams login", fg=typer.colors.RED)
+        typer.secho("Not authenticated. Run: rgt msteams login", fg=typer.colors.RED)
         raise typer.Exit(1)
 
     typer.echo("\nChannels:")
@@ -318,7 +318,7 @@ def list_users_cmd(
     client = _get_integration()
 
     if not client:
-        typer.secho("Not authenticated. Run: rg msteams login", fg=typer.colors.RED)
+        typer.secho("Not authenticated. Run: rgt msteams login", fg=typer.colors.RED)
         raise typer.Exit(1)
 
     typer.echo("\nUsers:")
@@ -355,7 +355,7 @@ def send_cmd(
     client = _get_integration()
 
     if not client:
-        typer.secho("Not authenticated. Run: rg msteams login", fg=typer.colors.RED)
+        typer.secho("Not authenticated. Run: rgt msteams login", fg=typer.colors.RED)
         raise typer.Exit(1)
 
     msteams_config = _get_msteams_config()
@@ -377,7 +377,7 @@ def send_cmd(
 
             if not team_id or not channel_id:
                 typer.secho(
-                    "Specify --team and --channel, or set defaults with 'rg msteams set-default'",
+                    "Specify --team and --channel, or set defaults with 'rgt msteams set-default'",
                     fg=typer.colors.RED,
                 )
                 raise typer.Exit(1)

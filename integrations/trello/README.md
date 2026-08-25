@@ -14,7 +14,7 @@ Kanban board task management with Trello cards and lists.
 ## Installation
 
 ```bash
-rg install trello
+rgt install trello
 ```
 
 ## Setup
@@ -43,71 +43,71 @@ active:
 
 ```bash
 # List your boards
-rg trello boards
+rgt trello boards
 
 # List board columns
-rg trello lists
+rgt trello lists
 
 # List labels
-rg trello labels
+rgt trello labels
 ```
 
 ### Cards
 
 ```bash
 # List my cards
-rg trello issues
+rgt trello issues
 
 # List all board cards
-rg trello issues --all
+rgt trello issues --all
 
 # Create card
-rg trello create "Fix login bug"
-rg trello create "Add feature" --desc "Details..." --list "In Progress"
+rgt trello create "Fix login bug"
+rgt trello create "Add feature" --desc "Details..." --list "In Progress"
 
 # Move card to list
-rg trello move TRELLO-abc123 "Done"
+rgt trello move TRELLO-abc123 "Done"
 
 # Archive card
-rg trello archive TRELLO-abc123
+rgt trello archive TRELLO-abc123
 
 # Search
-rg trello search "login"
+rgt trello search "login"
 ```
 
 ### Assignment
 
 ```bash
 # List board members
-rg trello team
+rgt trello team
 
 # List unassigned cards
-rg trello unassigned
+rgt trello unassigned
 
 # Assign card
-rg trello assign TRELLO-abc123 "John"
+rgt trello assign TRELLO-abc123 "John"
 
 # Unassign
-rg trello unassign TRELLO-abc123
+rgt trello unassign TRELLO-abc123
 ```
 
 ### Labels & Checklists
 
 ```bash
 # Add label
-rg trello add-label TRELLO-abc123 "urgent"
+rgt trello add-label TRELLO-abc123 "urgent"
 
 # Show checklists
-rg trello checklists TRELLO-abc123
+rgt trello checklists TRELLO-abc123
 
 # Create checklist
-rg trello add-checklist TRELLO-abc123 "Tasks" --items "Item 1,Item 2,Item 3"
+rgt trello add-checklist TRELLO-abc123 "Tasks" --items "Item 1,Item 2,Item 3"
 ```
 
 ### Status
 
 ```bash
-rg trello status
+rgt trello status
 ```
 
 ## How Lists Work
@@ -123,7 +123,7 @@ Board
 └── Done
 ```
 
-Use `rg trello move` to change card status by moving to a list.
+Use `rgt trello move` to change card status by moving to a list.
 
 ## ID Format
 
@@ -137,11 +137,11 @@ Trello checklists are great for breaking down tasks:
 
 ```bash
 # Create checklist with items
-rg trello add-checklist TRELLO-abc "Deploy Steps" \
+rgt trello add-checklist TRELLO-abc "Deploy Steps" \
   --items "Build,Test,Deploy,Verify"
 
 # View checklists
-rg trello checklists TRELLO-abc
+rgt trello checklists TRELLO-abc
 ```
 
 ## Limitations

@@ -2,18 +2,18 @@
 Linear CLI commands - Team, cycle, and issue management.
 
 Commands:
-- rg linear teams      : List accessible teams
-- rg linear issues     : List my active issues
-- rg linear team       : List team members
-- rg linear assign     : Assign issue to team member
-- rg linear unassigned : List unassigned issues
-- rg linear create     : Create a new issue
-- rg linear link       : Link two issues
-- rg linear cycle      : Show active cycle
-- rg linear cycles     : List all cycles
-- rg linear backlog    : Show backlog issues
-- rg linear states     : Show workflow states
-- rg linear labels     : Show available labels
+- rgt linear teams      : List accessible teams
+- rgt linear issues     : List my active issues
+- rgt linear team       : List team members
+- rgt linear assign     : Assign issue to team member
+- rgt linear unassigned : List unassigned issues
+- rgt linear create     : Create a new issue
+- rgt linear link       : Link two issues
+- rgt linear cycle      : Show active cycle
+- rgt linear cycles     : List all cycles
+- rgt linear backlog    : Show backlog issues
+- rgt linear states     : Show workflow states
+- rgt linear labels     : Show available labels
 """
 
 import typer
@@ -44,7 +44,7 @@ def _get_linear():
 
     if not linear:
         console.print("[red]Linear integration not configured.[/red]")
-        console.print("[dim]Run 'rg install linear' to set up[/dim]")
+        console.print("[dim]Run 'rgt install linear' to set up[/dim]")
         raise typer.Exit(1)
 
     return linear
@@ -184,7 +184,7 @@ def list_unassigned():
 
     console.print(table)
     console.print(f"\n[dim]Total: {len(issues)} unassigned[/dim]")
-    console.print("[dim]Use 'rg linear assign <issue> <user>' to assign[/dim]")
+    console.print("[dim]Use 'rgt linear assign <issue> <user>' to assign[/dim]")
 
 
 @linear_app.command("assign")

@@ -14,9 +14,9 @@
     }
   ],
   "post_install": [
-    "Show version: rg version show",
-    "Release: rg version release patch/minor/major",
-    "Or use shortcut: rg release patch"
+    "Show version: rgt version show",
+    "Release: rgt version release patch/minor/major",
+    "Or use shortcut: rgt release patch"
   ],
   "links": {
     "semver": "https://semver.org",

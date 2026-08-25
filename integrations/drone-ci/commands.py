@@ -2,9 +2,9 @@
 Drone CI CLI commands for RedGit.
 
 Commands:
-- rg drone-ci status  : Show status overview
-- rg drone-ci builds  : List builds
-- rg drone-ci trigger : Trigger a build
+- rgt drone-ci status  : Show status overview
+- rgt drone-ci builds  : List builds
+- rgt drone-ci trigger : Trigger a build
 """
 
 import typer
@@ -34,7 +34,7 @@ def _get_drone():
 
     if not drone:
         console.print("[red]Drone CI integration not configured.[/red]")
-        console.print("[dim]Run 'rg install drone-ci' to set up[/dim]")
+        console.print("[dim]Run 'rgt install drone-ci' to set up[/dim]")
         raise typer.Exit(1)
 
     return drone

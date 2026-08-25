@@ -23,7 +23,7 @@
       "label": "Project ID",
       "type": "string",
       "required": false,
-      "help": "Copy from project URL. Run 'rg asana projects' to list"
+      "help": "Copy from project URL. Run 'rgt asana projects' to list"
     },
     {
       "name": "project_key",
@@ -35,9 +35,9 @@
     }
   ],
   "post_install": [
-    "Run 'rg asana workspaces' to see your workspaces",
-    "Run 'rg asana projects' to list projects",
-    "Run 'rg asana issues' to see your tasks"
+    "Run 'rgt asana workspaces' to see your workspaces",
+    "Run 'rgt asana projects' to list projects",
+    "Run 'rgt asana issues' to see your tasks"
   ],
   "links": {
     "developer_console": "https://app.asana.com/0/developer-console",

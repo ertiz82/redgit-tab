@@ -29,8 +29,8 @@
     }
   ],
   "post_install": [
-    "Run 'rg azure-pipelines status' to see pipeline status",
-    "Run 'rg azure-pipelines pipelines' to list pipelines"
+    "Run 'rgt azure-pipelines status' to see pipeline status",
+    "Run 'rgt azure-pipelines pipelines' to list pipelines"
   ],
   "links": {
     "tokens": "https://dev.azure.com/{organization}/_usersSettings/tokens",

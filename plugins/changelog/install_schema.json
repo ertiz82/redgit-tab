@@ -22,8 +22,8 @@
     }
   ],
   "post_install": [
-    "Generate changelog: rg changelog generate <version>",
-    "View current changelog: rg changelog show"
+    "Generate changelog: rgt changelog generate <version>",
+    "View current changelog: rgt changelog show"
   ],
   "links": {
     "conventional_commits": "https://www.conventionalcommits.org",

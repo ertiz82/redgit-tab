@@ -2,9 +2,9 @@
 CircleCI CLI commands for RedGit.
 
 Commands:
-- rg circleci status    : Show status overview
-- rg circleci pipelines : List pipelines
-- rg circleci trigger   : Trigger a pipeline
+- rgt circleci status    : Show status overview
+- rgt circleci pipelines : List pipelines
+- rgt circleci trigger   : Trigger a pipeline
 """
 
 import typer
@@ -34,7 +34,7 @@ def _get_circleci():
 
     if not circleci:
         console.print("[red]CircleCI integration not configured.[/red]")
-        console.print("[dim]Run 'rg install circleci' to set up[/dim]")
+        console.print("[dim]Run 'rgt install circleci' to set up[/dim]")
         raise typer.Exit(1)
 
     return circleci

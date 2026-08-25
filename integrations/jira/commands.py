@@ -2,15 +2,15 @@
 Jira CLI commands - Project, team, and issue management.
 
 Commands:
-- rg jira projects     : List accessible projects
-- rg jira issues       : List my active issues
-- rg jira team         : List project team members
-- rg jira assign       : Assign issue to team member
-- rg jira unassigned   : List unassigned issues
-- rg jira create       : Create a new issue
-- rg jira link         : Link two issues
-- rg jira epic         : Show epic and its children
-- rg jira move-sprint  : Move issues to sprint
+- rgt jira projects     : List accessible projects
+- rgt jira issues       : List my active issues
+- rgt jira team         : List project team members
+- rgt jira assign       : Assign issue to team member
+- rgt jira unassigned   : List unassigned issues
+- rgt jira create       : Create a new issue
+- rgt jira link         : Link two issues
+- rgt jira epic         : Show epic and its children
+- rgt jira move-sprint  : Move issues to sprint
 """
 
 import typer
@@ -40,7 +40,7 @@ def _get_jira():
 
     if not jira:
         console.print("[red]Jira integration not configured.[/red]")
-        console.print("[dim]Run 'rg install jira' to set up[/dim]")
+        console.print("[dim]Run 'rgt install jira' to set up[/dim]")
         raise typer.Exit(1)
 
     return jira
@@ -184,7 +184,7 @@ def list_unassigned():
 
     console.print(table)
     console.print(f"\n[dim]Total: {len(issues)} unassigned[/dim]")
-    console.print("[dim]Use 'rg jira assign <issue> <user>' to assign[/dim]")
+    console.print("[dim]Use 'rgt jira assign <issue> <user>' to assign[/dim]")
 
 
 @jira_app.command("assign")
@@ -434,7 +434,7 @@ def link_issues_cmd(
         console.print(f"\n[green]Link created successfully[/green]")
     else:
         console.print(f"[red]Failed to create link.[/red]")
-        console.print("[dim]Check link type with 'rg jira link-types'[/dim]")
+        console.print("[dim]Check link type with 'rgt jira link-types'[/dim]")
         raise typer.Exit(1)
 
 

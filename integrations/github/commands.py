@@ -2,11 +2,11 @@
 GitHub CLI commands for RedGit.
 
 Commands:
-- rg github status   : Show connection status
-- rg github repos    : List repositories
-- rg github prs      : List pull requests
-- rg github pr       : Create pull request
-- rg github branches : List branches
+- rgt github status   : Show connection status
+- rgt github repos    : List repositories
+- rgt github prs      : List pull requests
+- rgt github pr       : Create pull request
+- rgt github branches : List branches
 """
 
 import typer
@@ -36,7 +36,7 @@ def _get_github():
 
     if not github:
         console.print("[red]GitHub integration not configured.[/red]")
-        console.print("[dim]Run 'rg install github' to set up[/dim]")
+        console.print("[dim]Run 'rgt install github' to set up[/dim]")
         raise typer.Exit(1)
 
     return github

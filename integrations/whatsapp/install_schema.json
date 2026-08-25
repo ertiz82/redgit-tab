@@ -29,7 +29,7 @@
     }
   ],
   "post_install": [
-    "Test with 'rg notify \"Hello from RedGit!\"'",
+    "Test with 'rgt notify \"Hello from RedGit!\"'",
     "Recipient must have messaged your business number first"
   ],
   "links": {

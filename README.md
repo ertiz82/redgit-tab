@@ -28,12 +28,12 @@ Install integrations directly from this tap:
 
 ```bash
 # Install an integration
-rg install slack
-rg install github
-rg install linear
+rgt install slack
+rgt install github
+rgt install linear
 
 # Install specific version
-rg install slack@v1.0.0
+rgt install slack@v1.0.0
 ```
 
 ## Available Integrations
@@ -132,20 +132,20 @@ Track application errors, link commits to issues, and auto-resolve on deploy.
 
 ```bash
 # Add GitHub integration
-rg install github
+rgt install github
 
 # Add Slack notifications
-rg install slack
+rgt install slack
 
 # Add task management (choose one: linear, clickup, jira, asana, etc.)
-rg install linear
-rg install clickup
+rgt install linear
+rgt install clickup
 
 # Add Sentry for error tracking
-rg install sentry
+rgt install sentry
 
 # List installed integrations
-rg integrations
+rgt integrations
 ```
 
 ## Configuration

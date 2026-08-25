@@ -12,7 +12,7 @@ Code hosting with PRs, branches, and repository management.
 ## Installation
 
 ```bash
-rg install github
+rgt install github
 ```
 
 ## Setup
@@ -43,45 +43,45 @@ active:
 
 ```bash
 # Show connection status
-rg github status
+rgt github status
 
 # List your repositories
-rg github repos
+rgt github repos
 
 # Show repo info
-rg github info
+rgt github info
 ```
 
 ### Pull Requests
 
 ```bash
 # List open PRs
-rg github prs
+rgt github prs
 
 # List all PRs
-rg github prs --state all
+rgt github prs --state all
 
 # Create PR from current branch
-rg github pr "Add new feature"
+rgt github pr "Add new feature"
 
 # Create PR with body
-rg github pr "Add feature" --body "Description here"
+rgt github pr "Add feature" --body "Description here"
 
 # Merge PR
-rg github merge 123
+rgt github merge 123
 ```
 
 ### Branches
 
 ```bash
 # List branches
-rg github branches
+rgt github branches
 
 # Create branch
-rg github branch feature/new-feature
+rgt github branch feature/new-feature
 
 # Delete branch
-rg github delete-branch feature/old-branch
+rgt github delete-branch feature/old-branch
 ```
 
 ## Auto-Detection

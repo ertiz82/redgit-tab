@@ -13,7 +13,7 @@ Manage pipelines, trigger workflows, view status and artifacts.
 ## Installation
 
 ```bash
-rg install circleci
+rgt install circleci
 ```
 
 ## Setup
@@ -42,60 +42,60 @@ active:
 
 ```bash
 # List recent pipelines
-rg circleci pipelines
+rgt circleci pipelines
 
 # List pipelines for branch
-rg circleci pipelines --branch main
+rgt circleci pipelines --branch main
 
 # Show pipeline details
-rg circleci pipeline <pipeline-id>
+rgt circleci pipeline <pipeline-id>
 ```
 
 ### Workflows
 
 ```bash
 # List workflows for a pipeline
-rg circleci workflows <pipeline-id>
+rgt circleci workflows <pipeline-id>
 
 # Show workflow jobs
-rg circleci jobs <workflow-id>
+rgt circleci jobs <workflow-id>
 ```
 
 ### Trigger
 
 ```bash
 # Trigger pipeline on current branch
-rg circleci trigger
+rgt circleci trigger
 
 # Trigger on specific branch
-rg circleci trigger --branch main
+rgt circleci trigger --branch main
 
 # Trigger with parameters
-rg circleci trigger --param deploy=true
+rgt circleci trigger --param deploy=true
 ```
 
 ### Rerun
 
 ```bash
 # Rerun entire workflow
-rg circleci rerun <workflow-id>
+rgt circleci rerun <workflow-id>
 
 # Rerun from failed jobs only
-rg circleci rerun <workflow-id> --from-failed
+rgt circleci rerun <workflow-id> --from-failed
 ```
 
 ### Cancel
 
 ```bash
 # Cancel a workflow
-rg circleci cancel <workflow-id>
+rgt circleci cancel <workflow-id>
 ```
 
 ### Artifacts
 
 ```bash
 # List job artifacts
-rg circleci artifacts <job-number>
+rgt circleci artifacts <job-number>
 ```
 
 ## Project Slug Format
@@ -130,7 +130,7 @@ parameters:
 
 Trigger with parameters:
 ```bash
-rg circleci trigger --param deploy=true
+rgt circleci trigger --param deploy=true
 ```
 
 ## Environment Variables

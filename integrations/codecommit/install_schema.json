@@ -31,7 +31,7 @@
   ],
   "post_install": [
     "Ensure AWS credentials are configured (aws configure)",
-    "Run 'rg codecommit status' to verify connection",
+    "Run 'rgt codecommit status' to verify connection",
     "Requires: pip install boto3"
   ],
   "links": {

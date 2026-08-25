@@ -2,11 +2,11 @@
 Notion CLI commands for RedGit.
 
 Commands:
-- rg notion databases : List accessible databases
-- rg notion issues    : List my tasks
-- rg notion team      : List workspace members
-- rg notion create    : Create a new task
-- rg notion assign    : Assign task to member
+- rgt notion databases : List accessible databases
+- rgt notion issues    : List my tasks
+- rgt notion team      : List workspace members
+- rgt notion create    : Create a new task
+- rgt notion assign    : Assign task to member
 """
 
 import typer
@@ -36,7 +36,7 @@ def _get_notion():
 
     if not notion:
         console.print("[red]Notion integration not configured.[/red]")
-        console.print("[dim]Run 'rg install notion' to set up[/dim]")
+        console.print("[dim]Run 'rgt install notion' to set up[/dim]")
         raise typer.Exit(1)
 
     return notion

@@ -45,7 +45,7 @@
     }
   ],
   "post_install": [
-    "Test with 'rg notify \"Hello from RedGit!\"'",
+    "Test with 'rgt notify \"Hello from RedGit!\"'",
     "Make sure bot is subscribed to the stream"
   ],
   "links": {

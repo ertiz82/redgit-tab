@@ -12,7 +12,7 @@ Send notifications to Telegram chats via Bot API.
 ## Installation
 
 ```bash
-rg install telegram
+rgt install telegram
 ```
 
 ## Setup
@@ -53,14 +53,14 @@ active:
 
 ```bash
 # Simple message
-rg notify "Build completed successfully"
+rgt notify "Build completed successfully"
 
 # With title
-rg notify "Deployment finished" --title "Production Deploy"
+rgt notify "Deployment finished" --title "Production Deploy"
 
 # With level
-rg notify "Tests failed" --level error
-rg notify "Feature deployed" --level success
+rgt notify "Tests failed" --level error
+rgt notify "Feature deployed" --level success
 ```
 
 ## Notification Levels

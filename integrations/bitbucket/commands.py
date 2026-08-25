@@ -2,11 +2,11 @@
 Bitbucket CLI commands for RedGit.
 
 Commands:
-- rg bitbucket status     : Show connection status
-- rg bitbucket workspaces : List workspaces
-- rg bitbucket repos      : List repositories
-- rg bitbucket prs        : List pull requests
-- rg bitbucket pr         : Create pull request
+- rgt bitbucket status     : Show connection status
+- rgt bitbucket workspaces : List workspaces
+- rgt bitbucket repos      : List repositories
+- rgt bitbucket prs        : List pull requests
+- rgt bitbucket pr         : Create pull request
 """
 
 import typer
@@ -36,7 +36,7 @@ def _get_bitbucket():
 
     if not bitbucket:
         console.print("[red]Bitbucket integration not configured.[/red]")
-        console.print("[dim]Run 'rg install bitbucket' to set up[/dim]")
+        console.print("[dim]Run 'rgt install bitbucket' to set up[/dim]")
         raise typer.Exit(1)
 
     return bitbucket

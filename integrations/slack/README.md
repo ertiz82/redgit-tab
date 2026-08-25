@@ -14,12 +14,12 @@ Send commit notifications, PR updates, and task status changes to Slack channels
 ## Installation
 
 ```bash
-rg install slack
+rgt install slack
 ```
 
 Or from the default tap:
 ```bash
-rg install slack
+rgt install slack
 ```
 
 ## Configuration
@@ -36,7 +36,7 @@ rg install slack
 
 Run the installation wizard:
 ```bash
-rg integration install slack
+rgt integration install slack
 ```
 
 Or manually edit `.redgit/config.yaml`:
@@ -67,28 +67,28 @@ export SLACK_WEBHOOK_URL="https://hooks.slack.com/services/..."
 
 ```bash
 # Check status
-rg slack status
+rgt slack status
 
 # Send test message
-rg slack test
-rg slack test -m "Custom test message"
+rgt slack test
+rgt slack test -m "Custom test message"
 
 # Send custom message
-rg slack send "Deployment complete! 🚀"
-rg slack send "Alert!" --mention "@here"
-rg slack send "Check this" --channel "#alerts"
+rgt slack send "Deployment complete! 🚀"
+rgt slack send "Alert!" --mention "@here"
+rgt slack send "Check this" --channel "#alerts"
 
 # Manually trigger notifications
-rg slack notify commit --branch main --message "feat: new feature"
-rg slack notify branch --branch feature/login
-rg slack notify pr --title "Add login" --url "https://github.com/..."
+rgt slack notify commit --branch main --message "feat: new feature"
+rgt slack notify branch --branch feature/login
+rgt slack notify pr --title "Add login" --url "https://github.com/..."
 ```
 
 ### Automatic Notifications
 
 Once configured, RedGit will automatically send notifications when:
 
-1. **Commits are made** via `rg propose` or `rg push`
+1. **Commits are made** via `rgt propose` or `rgt push`
 2. **Branches are created** for tasks
 3. **PRs are created** (when GitHub integration is active)
 

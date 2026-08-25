@@ -28,7 +28,7 @@
     }
   ],
   "post_install": [
-    "Test with 'rg notify \"Hello from RedGit!\"'",
+    "Test with 'rgt notify \"Hello from RedGit!\"'",
     "Discord webhook is ready for commit notifications"
   ],
   "links": {

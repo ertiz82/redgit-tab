@@ -2,9 +2,9 @@
 GitLab CI CLI commands for RedGit.
 
 Commands:
-- rg gitlab-ci status    : Show status overview
-- rg gitlab-ci pipelines : List pipelines
-- rg gitlab-ci trigger   : Trigger a pipeline
+- rgt gitlab-ci status    : Show status overview
+- rgt gitlab-ci pipelines : List pipelines
+- rgt gitlab-ci trigger   : Trigger a pipeline
 """
 
 import typer
@@ -34,7 +34,7 @@ def _get_gitlab_ci():
 
     if not gitlab:
         console.print("[red]GitLab CI integration not configured.[/red]")
-        console.print("[dim]Run 'rg install gitlab-ci' to set up[/dim]")
+        console.print("[dim]Run 'rgt install gitlab-ci' to set up[/dim]")
         raise typer.Exit(1)
 
     return gitlab

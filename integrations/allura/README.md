@@ -21,7 +21,7 @@ Apache Allura is the open source forge software that powers:
 ## Installation
 
 ```bash
-rg install allura
+rgt install allura
 ```
 
 ## Setup
@@ -54,46 +54,46 @@ active:
 
 ```bash
 # Show connection status
-rg allura status
+rgt allura status
 
 # Show project info
-rg allura project
+rgt allura project
 
 # Show repository info
-rg allura info
+rgt allura info
 
 # List branches
-rg allura branches
+rgt allura branches
 ```
 
 ### Merge Requests
 
 ```bash
 # List open merge requests
-rg allura mrs
+rgt allura mrs
 
 # Create merge request
-rg allura mr "Add new feature"
+rgt allura mr "Add new feature"
 ```
 
 ### Tickets
 
 ```bash
 # List open tickets
-rg allura tickets
+rgt allura tickets
 
 # Create ticket
-rg allura ticket "Bug: Something broken"
+rgt allura ticket "Bug: Something broken"
 ```
 
 ### Git Operations
 
 ```bash
 # Push current branch
-rg allura push
+rgt allura push
 
 # Fetch from remote
-rg allura fetch
+rgt allura fetch
 ```
 
 ## URL Formats

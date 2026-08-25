@@ -2,11 +2,11 @@
 AWS CodeCommit CLI commands for RedGit.
 
 Commands:
-- rg codecommit status   : Show connection status
-- rg codecommit repos    : List repositories
-- rg codecommit prs      : List pull requests
-- rg codecommit pr       : Create pull request
-- rg codecommit branches : List branches
+- rgt codecommit status   : Show connection status
+- rgt codecommit repos    : List repositories
+- rgt codecommit prs      : List pull requests
+- rgt codecommit pr       : Create pull request
+- rgt codecommit branches : List branches
 """
 
 import typer
@@ -36,7 +36,7 @@ def _get_codecommit():
 
     if not codecommit:
         console.print("[red]CodeCommit integration not configured.[/red]")
-        console.print("[dim]Run 'rg install codecommit' to set up[/dim]")
+        console.print("[dim]Run 'rgt install codecommit' to set up[/dim]")
         raise typer.Exit(1)
 
     return codecommit

@@ -2,11 +2,11 @@
 Azure Repos CLI commands for RedGit.
 
 Commands:
-- rg azure-repos status   : Show connection status
-- rg azure-repos projects : List projects
-- rg azure-repos repos    : List repositories
-- rg azure-repos prs      : List pull requests
-- rg azure-repos pr       : Create pull request
+- rgt azure-repos status   : Show connection status
+- rgt azure-repos projects : List projects
+- rgt azure-repos repos    : List repositories
+- rgt azure-repos prs      : List pull requests
+- rgt azure-repos pr       : Create pull request
 """
 
 import typer
@@ -36,7 +36,7 @@ def _get_azure_repos():
 
     if not azure:
         console.print("[red]Azure Repos integration not configured.[/red]")
-        console.print("[dim]Run 'rg install azure-repos' to set up[/dim]")
+        console.print("[dim]Run 'rgt install azure-repos' to set up[/dim]")
         raise typer.Exit(1)
 
     return azure

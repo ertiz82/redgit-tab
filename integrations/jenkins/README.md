@@ -13,7 +13,7 @@ Manage jobs, trigger builds, view status and logs.
 ## Installation
 
 ```bash
-rg install jenkins
+rgt install jenkins
 ```
 
 ## Setup
@@ -45,53 +45,53 @@ active:
 
 ```bash
 # List all jobs
-rg jenkins jobs
+rgt jenkins jobs
 
 # Show job details
-rg jenkins job my-project
+rgt jenkins job my-project
 ```
 
 ### Builds
 
 ```bash
 # List recent builds
-rg jenkins builds
+rgt jenkins builds
 
 # List builds for specific job
-rg jenkins builds --job my-project
+rgt jenkins builds --job my-project
 
 # Show build details
-rg jenkins build 123
+rgt jenkins build 123
 
 # View build logs
-rg jenkins logs 123
+rgt jenkins logs 123
 ```
 
 ### Trigger
 
 ```bash
 # Trigger default job
-rg jenkins trigger
+rgt jenkins trigger
 
 # Trigger specific job
-rg jenkins trigger --job my-project
+rgt jenkins trigger --job my-project
 
 # Trigger with parameters
-rg jenkins trigger --param BRANCH=main --param DEPLOY=true
+rgt jenkins trigger --param BRANCH=main --param DEPLOY=true
 ```
 
 ### Cancel
 
 ```bash
 # Stop a running build
-rg jenkins cancel 123
+rgt jenkins cancel 123
 ```
 
 ### Queue
 
 ```bash
 # Show build queue
-rg jenkins queue
+rgt jenkins queue
 ```
 
 ## Status Colors
@@ -111,10 +111,10 @@ Jenkins jobs can accept parameters:
 
 ```bash
 # Single parameter
-rg jenkins trigger --param BRANCH=feature/test
+rgt jenkins trigger --param BRANCH=feature/test
 
 # Multiple parameters
-rg jenkins trigger --param BRANCH=main --param ENV=staging --param DEPLOY=true
+rgt jenkins trigger --param BRANCH=main --param ENV=staging --param DEPLOY=true
 ```
 
 ## Pipeline Jobs
@@ -122,7 +122,7 @@ rg jenkins trigger --param BRANCH=main --param ENV=staging --param DEPLOY=true
 For multibranch pipeline jobs, specify the branch:
 
 ```bash
-rg jenkins trigger --job "my-pipeline/main"
+rgt jenkins trigger --job "my-pipeline/main"
 ```
 
 ## Environment Variables

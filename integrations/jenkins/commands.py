@@ -2,10 +2,10 @@
 Jenkins CLI commands for RedGit.
 
 Commands:
-- rg jenkins status  : Show status overview
-- rg jenkins jobs    : List jobs
-- rg jenkins builds  : List builds
-- rg jenkins trigger : Trigger a build
+- rgt jenkins status  : Show status overview
+- rgt jenkins jobs    : List jobs
+- rgt jenkins builds  : List builds
+- rgt jenkins trigger : Trigger a build
 """
 
 import typer
@@ -35,7 +35,7 @@ def _get_jenkins():
 
     if not jenkins:
         console.print("[red]Jenkins integration not configured.[/red]")
-        console.print("[dim]Run 'rg install jenkins' to set up[/dim]")
+        console.print("[dim]Run 'rgt install jenkins' to set up[/dim]")
         raise typer.Exit(1)
 
     return jenkins

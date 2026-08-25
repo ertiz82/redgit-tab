@@ -13,7 +13,7 @@ Manage pipelines, trigger jobs, view status and logs.
 ## Installation
 
 ```bash
-rg install gitlab-ci
+rgt install gitlab-ci
 ```
 
 ## Setup
@@ -44,66 +44,66 @@ active:
 
 ```bash
 # List recent pipelines
-rg gitlab-ci pipelines
+rgt gitlab-ci pipelines
 
 # List pipelines for branch
-rg gitlab-ci pipelines --branch main
+rgt gitlab-ci pipelines --branch main
 
 # List only failed pipelines
-rg gitlab-ci pipelines --status failed
+rgt gitlab-ci pipelines --status failed
 
 # Show pipeline details
-rg gitlab-ci pipeline 12345
+rgt gitlab-ci pipeline 12345
 ```
 
 ### Trigger
 
 ```bash
 # Trigger pipeline on current branch
-rg gitlab-ci trigger
+rgt gitlab-ci trigger
 
 # Trigger on specific branch
-rg gitlab-ci trigger --branch main
+rgt gitlab-ci trigger --branch main
 
 # Trigger with variables
-rg gitlab-ci trigger --var DEPLOY_ENV=staging
+rgt gitlab-ci trigger --var DEPLOY_ENV=staging
 ```
 
 ### Jobs
 
 ```bash
 # List jobs for a pipeline
-rg gitlab-ci jobs 12345
+rgt gitlab-ci jobs 12345
 
 # Retry a failed job
-rg gitlab-ci retry-job 67890
+rgt gitlab-ci retry-job 67890
 
 # Play a manual job
-rg gitlab-ci play 67890
+rgt gitlab-ci play 67890
 
 # View job logs
-rg gitlab-ci logs 67890
+rgt gitlab-ci logs 67890
 ```
 
 ### Re-run
 
 ```bash
 # Retry entire pipeline
-rg gitlab-ci retry 12345
+rgt gitlab-ci retry 12345
 ```
 
 ### Cancel
 
 ```bash
 # Cancel running pipeline
-rg gitlab-ci cancel 12345
+rgt gitlab-ci cancel 12345
 ```
 
 ### Schedules
 
 ```bash
 # List pipeline schedules
-rg gitlab-ci schedules
+rgt gitlab-ci schedules
 ```
 
 ## Status Icons

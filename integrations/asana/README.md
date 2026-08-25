@@ -14,7 +14,7 @@ Project and task management integration for Asana.
 ## Installation
 
 ```bash
-rg install asana
+rgt install asana
 ```
 
 ## Setup
@@ -42,68 +42,68 @@ active:
 
 ```bash
 # List workspaces
-rg asana workspaces
+rgt asana workspaces
 
 # List projects
-rg asana projects
+rgt asana projects
 
 # List sections (statuses)
-rg asana sections
+rgt asana sections
 ```
 
 ### Tasks
 
 ```bash
 # List my tasks
-rg asana issues
+rgt asana issues
 
 # List all project tasks
-rg asana issues --all
+rgt asana issues --all
 
 # Create task
-rg asana create "Fix login bug"
-rg asana create "Add feature" --notes "Details..." --section "In Progress"
+rgt asana create "Fix login bug"
+rgt asana create "Add feature" --notes "Details..." --section "In Progress"
 
 # Move task to section
-rg asana move ASANA-123 "Done"
+rgt asana move ASANA-123 "Done"
 
 # Complete task
-rg asana complete ASANA-123
+rgt asana complete ASANA-123
 
 # Search
-rg asana search "login"
+rgt asana search "login"
 ```
 
 ### Assignment
 
 ```bash
 # List team members
-rg asana team
+rgt asana team
 
 # List unassigned tasks
-rg asana unassigned
+rgt asana unassigned
 
 # Assign task
-rg asana assign ASANA-123 "John"
+rgt asana assign ASANA-123 "John"
 ```
 
 ### Subtasks & Tags
 
 ```bash
 # Show subtasks
-rg asana subtasks ASANA-123
+rgt asana subtasks ASANA-123
 
 # Add subtask
-rg asana add-subtask ASANA-123 "Sub-item"
+rgt asana add-subtask ASANA-123 "Sub-item"
 
 # Add tag
-rg asana tag ASANA-123 "urgent"
+rgt asana tag ASANA-123 "urgent"
 ```
 
 ### Status
 
 ```bash
-rg asana status
+rgt asana status
 ```
 
 ## How Sections Work
@@ -119,7 +119,7 @@ Project
 └── Done
 ```
 
-Use `rg asana move` to change task status by moving to a section.
+Use `rgt asana move` to change task status by moving to a section.
 
 ## ID Format
 
@@ -140,5 +140,5 @@ Task IDs are formatted as `{project_key}-{asana_gid}`:
 - Check you have access to the project
 
 ### "Workspace not found"
-- Run `rg asana workspaces` to list available workspaces
+- Run `rgt asana workspaces` to list available workspaces
 - Set workspace_id in config

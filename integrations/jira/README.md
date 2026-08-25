@@ -15,7 +15,7 @@ Full-featured Jira Cloud integration with Scrum/Kanban support.
 ## Installation
 
 ```bash
-rg integration install jira
+rgt integration install jira
 ```
 
 ## Configuration
@@ -49,8 +49,8 @@ integrations:
 
 ### Auto (default)
 Automatically transitions issues based on status mappings:
-- `rg propose` → moves to `after_propose` status
-- `rg push` → moves to `after_push` status
+- `rgt propose` → moves to `after_propose` status
+- `rgt push` → moves to `after_push` status
 
 ### Ask
 Prompts user to select target status for each issue from available transitions.
@@ -59,12 +59,12 @@ Prompts user to select target status for each issue from available transitions.
 
 ```bash
 # Workflow
-rg propose          # Creates issues, moves to "In Progress"
-rg push             # Pushes to remote, moves to "Done"
+rgt propose          # Creates issues, moves to "In Progress"
+rgt push             # Pushes to remote, moves to "Done"
 
 # Manual transitions
-rg task transition PROJ-123 "In Progress"
-rg task transition PROJ-123 "Done"
+rgt task transition PROJ-123 "In Progress"
+rgt task transition PROJ-123 "Done"
 ```
 
 ## API Features

@@ -37,8 +37,8 @@
     }
   ],
   "post_install": [
-    "Run 'rg drone-ci status' to see build status",
-    "Run 'rg drone-ci builds' to list builds"
+    "Run 'rgt drone-ci status' to see build status",
+    "Run 'rgt drone-ci builds' to list builds"
   ],
   "links": {
     "api_docs": "https://docs.drone.io/api/overview/"

@@ -20,8 +20,8 @@
     }
   ],
   "post_install": [
-    "Test with: rg tunnel start 8080",
-    "Check status: rg tunnel status"
+    "Test with: rgt tunnel start 8080",
+    "Check status: rgt tunnel status"
   ],
   "links": {
     "docs": "https://theboroer.github.io/localtunnel-www/",

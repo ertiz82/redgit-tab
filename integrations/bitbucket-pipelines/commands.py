@@ -2,9 +2,9 @@
 Bitbucket Pipelines CLI commands for RedGit.
 
 Commands:
-- rg bitbucket-pipelines status    : Show status overview
-- rg bitbucket-pipelines pipelines : List pipelines
-- rg bitbucket-pipelines trigger   : Trigger a pipeline
+- rgt bitbucket-pipelines status    : Show status overview
+- rgt bitbucket-pipelines pipelines : List pipelines
+- rgt bitbucket-pipelines trigger   : Trigger a pipeline
 """
 
 import typer
@@ -34,7 +34,7 @@ def _get_bitbucket():
 
     if not bb:
         console.print("[red]Bitbucket Pipelines integration not configured.[/red]")
-        console.print("[dim]Run 'rg install bitbucket-pipelines' to set up[/dim]")
+        console.print("[dim]Run 'rgt install bitbucket-pipelines' to set up[/dim]")
         raise typer.Exit(1)
 
     return bb

@@ -2,9 +2,9 @@
 Azure Pipelines CLI commands for RedGit.
 
 Commands:
-- rg azure-pipelines status   : Show status overview
-- rg azure-pipelines builds   : List builds
-- rg azure-pipelines trigger  : Trigger a pipeline
+- rgt azure-pipelines status   : Show status overview
+- rgt azure-pipelines builds   : List builds
+- rgt azure-pipelines trigger  : Trigger a pipeline
 """
 
 import typer
@@ -34,7 +34,7 @@ def _get_azure():
 
     if not azure:
         console.print("[red]Azure Pipelines integration not configured.[/red]")
-        console.print("[dim]Run 'rg install azure-pipelines' to set up[/dim]")
+        console.print("[dim]Run 'rgt install azure-pipelines' to set up[/dim]")
         raise typer.Exit(1)
 
     return azure

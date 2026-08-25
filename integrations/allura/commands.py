@@ -2,11 +2,11 @@
 Apache Allura CLI commands for RedGit.
 
 Commands:
-- rg allura status   : Show connection status
-- rg allura project  : Show project info
-- rg allura mrs      : List merge requests
-- rg allura tickets  : List tickets
-- rg allura branches : List branches
+- rgt allura status   : Show connection status
+- rgt allura project  : Show project info
+- rgt allura mrs      : List merge requests
+- rgt allura tickets  : List tickets
+- rgt allura branches : List branches
 """
 
 import typer
@@ -37,7 +37,7 @@ def _get_allura():
 
     if not allura:
         console.print("[red]Allura integration not configured.[/red]")
-        console.print("[dim]Run 'rg install allura' to set up[/dim]")
+        console.print("[dim]Run 'rgt install allura' to set up[/dim]")
         raise typer.Exit(1)
 
     return allura

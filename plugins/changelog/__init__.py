@@ -2,9 +2,9 @@
 Changelog Plugin - Automatic changelog generation from git commits.
 
 Commands:
-    rg changelog generate   - Generate changelog for current version
-    rg changelog show       - Show current changelog
-    rg changelog list       - List all changelogs
+    rgt changelog generate   - Generate changelog for current version
+    rgt changelog show       - Show current changelog
+    rgt changelog list       - List all changelogs
 
 Features:
     - Groups commits by type (feat, fix, chore, etc.)

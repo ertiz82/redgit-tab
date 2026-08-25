@@ -20,7 +20,7 @@ Code hosting with PRs, branches, and repository management on AWS.
 
 ```bash
 pip install boto3  # If not already installed
-rg install codecommit
+rgt install codecommit
 ```
 
 ## Setup
@@ -56,42 +56,42 @@ active:
 
 ```bash
 # Show connection status
-rg codecommit status
+rgt codecommit status
 
 # List repositories
-rg codecommit repos
+rgt codecommit repos
 
 # Show repo info
-rg codecommit info
+rgt codecommit info
 ```
 
 ### Pull Requests
 
 ```bash
 # List open PRs
-rg codecommit prs
+rgt codecommit prs
 
 # List closed PRs
-rg codecommit prs --status CLOSED
+rgt codecommit prs --status CLOSED
 
 # Create PR from current branch
-rg codecommit pr "Add new feature"
+rgt codecommit pr "Add new feature"
 
 # Merge PR
-rg codecommit merge pr-123
+rgt codecommit merge pr-123
 ```
 
 ### Branches
 
 ```bash
 # List branches
-rg codecommit branches
+rgt codecommit branches
 
 # Create branch
-rg codecommit branch feature/new-feature
+rgt codecommit branch feature/new-feature
 
 # Delete branch
-rg codecommit delete-branch feature/old-branch
+rgt codecommit delete-branch feature/old-branch
 ```
 
 ## Git Remote Setup

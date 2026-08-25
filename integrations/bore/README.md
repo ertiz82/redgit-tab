@@ -20,7 +20,7 @@ cargo install bore-cli
 # https://github.com/ekzhang/bore/releases
 
 # Install the integration
-rg install bore
+rgt install bore
 ```
 
 ## Configuration
@@ -34,13 +34,13 @@ rg install bore
 
 ```bash
 # Start a tunnel
-rg tunnel start 8080
+rgt tunnel start 8080
 
 # Check status
-rg tunnel status
+rgt tunnel status
 
 # Stop the tunnel
-rg tunnel stop
+rgt tunnel stop
 ```
 
 ## Self-Hosted Server

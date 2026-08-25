@@ -13,7 +13,7 @@ Manage pipelines, trigger builds, view status and logs.
 ## Installation
 
 ```bash
-rg install bitbucket-pipelines
+rgt install bitbucket-pipelines
 ```
 
 ## Setup
@@ -47,46 +47,46 @@ active:
 
 ```bash
 # List recent pipelines
-rg bitbucket-pipelines pipelines
+rgt bitbucket-pipelines pipelines
 
 # List pipelines for branch
-rg bitbucket-pipelines pipelines --branch main
+rgt bitbucket-pipelines pipelines --branch main
 
 # Show pipeline details
-rg bitbucket-pipelines pipeline <uuid>
+rgt bitbucket-pipelines pipeline <uuid>
 ```
 
 ### Steps
 
 ```bash
 # List steps for a pipeline
-rg bitbucket-pipelines steps <pipeline-uuid>
+rgt bitbucket-pipelines steps <pipeline-uuid>
 
 # View step logs
-rg bitbucket-pipelines logs <pipeline-uuid> <step-uuid>
+rgt bitbucket-pipelines logs <pipeline-uuid> <step-uuid>
 ```
 
 ### Trigger
 
 ```bash
 # Trigger pipeline on current branch
-rg bitbucket-pipelines trigger
+rgt bitbucket-pipelines trigger
 
 # Trigger on specific branch
-rg bitbucket-pipelines trigger --branch main
+rgt bitbucket-pipelines trigger --branch main
 
 # Trigger custom pipeline
-rg bitbucket-pipelines trigger --custom deploy-prod
+rgt bitbucket-pipelines trigger --custom deploy-prod
 
 # Trigger with variables
-rg bitbucket-pipelines trigger --var ENV=staging
+rgt bitbucket-pipelines trigger --var ENV=staging
 ```
 
 ### Stop
 
 ```bash
 # Stop a running pipeline
-rg bitbucket-pipelines stop <uuid>
+rgt bitbucket-pipelines stop <uuid>
 ```
 
 ## Status Icons
@@ -115,7 +115,7 @@ pipelines:
 
 Trigger:
 ```bash
-rg bitbucket-pipelines trigger --custom deploy-prod
+rgt bitbucket-pipelines trigger --custom deploy-prod
 ```
 
 ## Pipeline Variables
@@ -123,7 +123,7 @@ rg bitbucket-pipelines trigger --custom deploy-prod
 Pass variables when triggering:
 
 ```bash
-rg bitbucket-pipelines trigger --var ENV=staging --var DEBUG=true
+rgt bitbucket-pipelines trigger --var ENV=staging --var DEBUG=true
 ```
 
 ## Environment Variables

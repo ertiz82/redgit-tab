@@ -424,6 +424,6 @@ class MSTeamsIntegration(NotificationBase):
         client_id = config_values.get("client_id", "")
         if tenant_id and client_id:
             typer.echo("\n   Graph API configured.")
-            typer.echo("   Run 'rg msteams login' to authenticate.")
+            typer.echo("   Run 'rgt msteams login' to authenticate.")
 
         return config_values

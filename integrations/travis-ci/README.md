@@ -12,7 +12,7 @@ Manage builds, trigger jobs, view status and logs.
 ## Installation
 
 ```bash
-rg install travis-ci
+rgt install travis-ci
 ```
 
 ## Setup
@@ -41,47 +41,47 @@ active:
 
 ```bash
 # List recent builds
-rg travis-ci builds
+rgt travis-ci builds
 
 # List builds for branch
-rg travis-ci builds --branch main
+rgt travis-ci builds --branch main
 
 # Show build details
-rg travis-ci build 12345
+rgt travis-ci build 12345
 ```
 
 ### Trigger
 
 ```bash
 # Trigger build on current branch
-rg travis-ci trigger
+rgt travis-ci trigger
 
 # Trigger on specific branch
-rg travis-ci trigger --branch main
+rgt travis-ci trigger --branch main
 ```
 
 ### Jobs
 
 ```bash
 # List jobs for a build
-rg travis-ci jobs 12345
+rgt travis-ci jobs 12345
 
 # View job logs
-rg travis-ci logs 67890
+rgt travis-ci logs 67890
 ```
 
 ### Restart
 
 ```bash
 # Restart a build
-rg travis-ci restart 12345
+rgt travis-ci restart 12345
 ```
 
 ### Cancel
 
 ```bash
 # Cancel a running build
-rg travis-ci cancel 12345
+rgt travis-ci cancel 12345
 ```
 
 ## Status Icons

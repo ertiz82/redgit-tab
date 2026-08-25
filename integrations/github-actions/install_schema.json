@@ -29,8 +29,8 @@
     }
   ],
   "post_install": [
-    "Run 'rg github-actions status' to see workflow status",
-    "Run 'rg github-actions workflows' to list workflows"
+    "Run 'rgt github-actions status' to see workflow status",
+    "Run 'rgt github-actions workflows' to list workflows"
   ],
   "links": {
     "tokens": "https://github.com/settings/tokens",

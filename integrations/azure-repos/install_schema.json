@@ -45,8 +45,8 @@
     }
   ],
   "post_install": [
-    "Run 'rg azure-repos status' to verify connection",
-    "Run 'rg azure-repos repos' to list repositories"
+    "Run 'rgt azure-repos status' to verify connection",
+    "Run 'rgt azure-repos repos' to list repositories"
   ],
   "links": {
     "pat_guide": "https://docs.microsoft.com/en-us/azure/devops/organizations/accounts/use-personal-access-tokens-to-authenticate",

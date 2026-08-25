@@ -14,7 +14,7 @@ Manage builds, trigger pipelines, view status and logs.
 ## Installation
 
 ```bash
-rg install drone-ci
+rgt install drone-ci
 ```
 
 ## Setup
@@ -45,77 +45,77 @@ active:
 
 ```bash
 # List recent builds
-rg drone-ci builds
+rgt drone-ci builds
 
 # List builds for branch
-rg drone-ci builds --branch main
+rgt drone-ci builds --branch main
 
 # Show build details
-rg drone-ci build 123
+rgt drone-ci build 123
 ```
 
 ### Stages
 
 ```bash
 # List stages for a build
-rg drone-ci stages 123
+rgt drone-ci stages 123
 ```
 
 ### Trigger
 
 ```bash
 # Trigger build on current branch
-rg drone-ci trigger
+rgt drone-ci trigger
 
 # Trigger on specific branch
-rg drone-ci trigger --branch main
+rgt drone-ci trigger --branch main
 
 # Trigger with parameters
-rg drone-ci trigger --param DEPLOY=true
+rgt drone-ci trigger --param DEPLOY=true
 ```
 
 ### Logs
 
 ```bash
 # View build logs (stage 1, step 1)
-rg drone-ci logs 123
+rgt drone-ci logs 123
 
 # View specific stage/step logs
-rg drone-ci logs 123 --stage 2 --step 1
+rgt drone-ci logs 123 --stage 2 --step 1
 ```
 
 ### Restart
 
 ```bash
 # Restart a build
-rg drone-ci restart 123
+rgt drone-ci restart 123
 ```
 
 ### Cancel
 
 ```bash
 # Cancel a running build
-rg drone-ci cancel 123
+rgt drone-ci cancel 123
 ```
 
 ### Promote
 
 ```bash
 # Promote build to environment
-rg drone-ci promote 123 --target production
+rgt drone-ci promote 123 --target production
 
 # Promote with parameters
-rg drone-ci promote 123 --target staging --param VERSION=1.0
+rgt drone-ci promote 123 --target staging --param VERSION=1.0
 ```
 
 ### Approvals
 
 ```bash
 # Approve a blocked stage
-rg drone-ci approve 123 --stage 2
+rgt drone-ci approve 123 --stage 2
 
 # Decline a blocked stage
-rg drone-ci decline 123 --stage 2
+rgt drone-ci decline 123 --stage 2
 ```
 
 ## Status Icons
@@ -151,7 +151,7 @@ steps:
 
 Promote:
 ```bash
-rg drone-ci promote 123 --target production
+rgt drone-ci promote 123 --target production
 ```
 
 ## Approval Gates

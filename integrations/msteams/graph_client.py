@@ -79,7 +79,7 @@ class GraphClient:
     def _ensure_token(self):
         """Ensure we have a valid access token, refreshing if needed."""
         if not self.access_token:
-            raise GraphAPIError("Not authenticated. Run 'rg msteams login' first.")
+            raise GraphAPIError("Not authenticated. Run 'rgt msteams login' first.")
 
         # Check if token is expired (with 5-minute buffer)
         if self.token_expires_at and time.time() > (self.token_expires_at - 300):
@@ -88,7 +88,7 @@ class GraphClient:
     def refresh_access_token(self):
         """Refresh the access token using refresh token."""
         if not self.refresh_token:
-            raise TokenRefreshError("No refresh token available. Run 'rg msteams login'.")
+            raise TokenRefreshError("No refresh token available. Run 'rgt msteams login'.")
 
         try:
             token_info = self._auth.refresh_token(self.refresh_token)
@@ -164,7 +164,7 @@ class GraphClient:
                     self.refresh_access_token()
                     return self._request(method, endpoint, data, content_type, False)
                 except TokenRefreshError:
-                    raise GraphAPIError("Authentication expired. Run 'rg msteams login'.")
+                    raise GraphAPIError("Authentication expired. Run 'rgt msteams login'.")
 
             elif status == 429:
                 retry_after = e.headers.get("Retry-After", "60")

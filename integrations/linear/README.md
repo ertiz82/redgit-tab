@@ -16,7 +16,7 @@ Modern issue tracking integration for Linear - the issue tracker built for moder
 ## Installation
 
 ```bash
-rg install linear
+rgt install linear
 ```
 
 ## Configuration
@@ -47,90 +47,90 @@ active:
 
 ```bash
 # List accessible teams
-rg linear teams
+rgt linear teams
 
 # List my active issues
-rg linear issues
+rgt linear issues
 
 # List all team issues
-rg linear issues --all
+rgt linear issues --all
 
 # Show team members
-rg linear team
+rgt linear team
 
 # List unassigned issues
-rg linear unassigned
+rgt linear unassigned
 
 # Search issues
-rg linear search "login bug"
+rgt linear search "login bug"
 ```
 
 ### Issue Operations
 
 ```bash
 # Create an issue
-rg linear create "Fix login bug"
-rg linear create "Add dark mode" --desc "Implement dark theme" --points 3
-rg linear create "Sub-task" --parent ENG-100
+rgt linear create "Fix login bug"
+rgt linear create "Add dark mode" --desc "Implement dark theme" --points 3
+rgt linear create "Sub-task" --parent ENG-100
 
 # Assign/unassign
-rg linear assign ENG-123 "John"
-rg linear assign ENG-123 1  # By number from team list
-rg linear unassign ENG-123
+rgt linear assign ENG-123 "John"
+rgt linear assign ENG-123 1  # By number from team list
+rgt linear unassign ENG-123
 
 # Set estimate
-rg linear estimate ENG-123 5
+rgt linear estimate ENG-123 5
 ```
 
 ### Cycles (Sprints)
 
 ```bash
 # Show active cycle
-rg linear cycle
+rgt linear cycle
 
 # List all cycles
-rg linear cycles
+rgt linear cycles
 
 # Show backlog
-rg linear backlog
+rgt linear backlog
 
 # Move issues to cycle
-rg linear move-cycle ENG-1,ENG-2,ENG-3
-rg linear move-cycle ENG-123 --cycle <cycle-id>
+rgt linear move-cycle ENG-1,ENG-2,ENG-3
+rgt linear move-cycle ENG-123 --cycle <cycle-id>
 ```
 
 ### Issue Relations
 
 ```bash
 # Link issues
-rg linear link ENG-123 ENG-456 --type blocks
-rg linear link ENG-123 ENG-456 --type related
+rgt linear link ENG-123 ENG-456 --type blocks
+rgt linear link ENG-123 ENG-456 --type related
 
 # Show issue links
-rg linear links ENG-123
+rgt linear links ENG-123
 
 # Show child issues
-rg linear children ENG-100
+rgt linear children ENG-100
 ```
 
 ### Workflow & Labels
 
 ```bash
 # Show workflow states
-rg linear states
+rgt linear states
 
 # Show available labels
-rg linear labels
+rgt linear labels
 
 # Show projects
-rg linear projects
+rgt linear projects
 ```
 
 ### Status
 
 ```bash
 # Check integration status
-rg linear status
+rgt linear status
 ```
 
 ## Branch Naming
@@ -149,7 +149,7 @@ Example branches:
 
 ## Git Workflow Integration
 
-When you select a Linear issue with `rg work`:
+When you select a Linear issue with `rgt work`:
 
 1. Branch is created from issue ID
 2. Commits can reference the issue
@@ -185,7 +185,7 @@ See [Linear API Docs](https://developers.linear.app/docs/graphql/working-with-th
 
 ### "Team not found"
 
-Make sure the `team_key` matches exactly (case-sensitive). Run `rg linear teams` to see available teams.
+Make sure the `team_key` matches exactly (case-sensitive). Run `rgt linear teams` to see available teams.
 
 ### "API key invalid"
 

@@ -2,11 +2,11 @@
 GitLab CLI commands for RedGit.
 
 Commands:
-- rg gitlab status   : Show connection status
-- rg gitlab projects : List projects
-- rg gitlab mrs      : List merge requests
-- rg gitlab mr       : Create merge request
-- rg gitlab branches : List branches
+- rgt gitlab status   : Show connection status
+- rgt gitlab projects : List projects
+- rgt gitlab mrs      : List merge requests
+- rgt gitlab mr       : Create merge request
+- rgt gitlab branches : List branches
 """
 
 import typer
@@ -36,7 +36,7 @@ def _get_gitlab():
 
     if not gitlab:
         console.print("[red]GitLab integration not configured.[/red]")
-        console.print("[dim]Run 'rg install gitlab' to set up[/dim]")
+        console.print("[dim]Run 'rgt install gitlab' to set up[/dim]")
         raise typer.Exit(1)
 
     return gitlab

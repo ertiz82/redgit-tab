@@ -45,8 +45,8 @@
     }
   ],
   "post_install": [
-    "Run 'rg bitbucket status' to verify connection",
-    "Run 'rg bitbucket repos' to list repositories"
+    "Run 'rgt bitbucket status' to verify connection",
+    "Run 'rgt bitbucket repos' to list repositories"
   ],
   "links": {
     "app_passwords": "https://bitbucket.org/account/settings/app-passwords/",

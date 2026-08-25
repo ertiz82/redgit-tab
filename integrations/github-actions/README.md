@@ -13,7 +13,7 @@ Manage workflows, trigger runs, view status and logs.
 ## Installation
 
 ```bash
-rg install github-actions
+rgt install github-actions
 ```
 
 ## Setup
@@ -45,59 +45,59 @@ active:
 
 ```bash
 # List workflows
-rg github-actions workflows
+rgt github-actions workflows
 
 # Show workflow details
-rg github-actions workflow ci.yml
+rgt github-actions workflow ci.yml
 ```
 
 ### Runs
 
 ```bash
 # List recent runs
-rg github-actions runs
+rgt github-actions runs
 
 # List runs for branch
-rg github-actions runs --branch main
+rgt github-actions runs --branch main
 
 # List only failed runs
-rg github-actions runs --status failed
+rgt github-actions runs --status failed
 
 # Show run details
-rg github-actions run 12345678
+rgt github-actions run 12345678
 
 # Show run jobs
-rg github-actions jobs 12345678
+rgt github-actions jobs 12345678
 ```
 
 ### Trigger
 
 ```bash
 # Trigger workflow
-rg github-actions trigger ci.yml
+rgt github-actions trigger ci.yml
 
 # Trigger on specific branch
-rg github-actions trigger ci.yml --branch feature/test
+rgt github-actions trigger ci.yml --branch feature/test
 
 # Trigger with inputs
-rg github-actions trigger deploy.yml --input environment=staging
+rgt github-actions trigger deploy.yml --input environment=staging
 ```
 
 ### Re-run
 
 ```bash
 # Re-run entire workflow
-rg github-actions rerun 12345678
+rgt github-actions rerun 12345678
 
 # Re-run only failed jobs
-rg github-actions rerun 12345678 --failed-only
+rgt github-actions rerun 12345678 --failed-only
 ```
 
 ### Cancel
 
 ```bash
 # Cancel running workflow
-rg github-actions cancel 12345678
+rgt github-actions cancel 12345678
 ```
 
 ## Status Icons

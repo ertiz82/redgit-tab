@@ -43,8 +43,8 @@
     }
   ],
   "post_install": [
-    "Test with: rg notify send \"Hello from RedGit!\"",
-    "Check status: rg notify status"
+    "Test with: rgt notify send \"Hello from RedGit!\"",
+    "Check status: rgt notify status"
   ],
   "links": {
     "botfather": "https://t.me/BotFather",

@@ -35,9 +35,9 @@
     }
   ],
   "post_install": [
-    "Test with: rg tunnel start 8080",
-    "Check status: rg tunnel status",
-    "Stop tunnel: rg tunnel stop"
+    "Test with: rgt tunnel start 8080",
+    "Check status: rgt tunnel status",
+    "Stop tunnel: rgt tunnel stop"
   ],
   "links": {
     "dashboard": "https://dashboard.ngrok.com",

@@ -45,8 +45,8 @@
   ],
   "post_install": [
     "Make sure to share the database with your integration",
-    "Run 'rg notion databases' to verify connection",
-    "Run 'rg notion issues' to see your tasks"
+    "Run 'rgt notion databases' to verify connection",
+    "Run 'rgt notion issues' to see your tasks"
   ],
   "links": {
     "create_integration": "https://www.notion.so/my-integrations",

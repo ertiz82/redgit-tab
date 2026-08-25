@@ -2,13 +2,13 @@
 Asana CLI commands for RedGit.
 
 Commands:
-- rg asana workspaces : List workspaces
-- rg asana projects   : List projects
-- rg asana issues     : List my tasks
-- rg asana sections   : List project sections
-- rg asana team       : List workspace members
-- rg asana create     : Create a new task
-- rg asana assign     : Assign task
+- rgt asana workspaces : List workspaces
+- rgt asana projects   : List projects
+- rgt asana issues     : List my tasks
+- rgt asana sections   : List project sections
+- rgt asana team       : List workspace members
+- rgt asana create     : Create a new task
+- rgt asana assign     : Assign task
 """
 
 import typer
@@ -38,7 +38,7 @@ def _get_asana():
 
     if not asana:
         console.print("[red]Asana integration not configured.[/red]")
-        console.print("[dim]Run 'rg install asana' to set up[/dim]")
+        console.print("[dim]Run 'rgt install asana' to set up[/dim]")
         raise typer.Exit(1)
 
     return asana
@@ -282,7 +282,7 @@ def move_task(
         console.print(f"[green]Moved {issue_key} to {section}[/green]")
     else:
         console.print("[red]Failed to move task.[/red]")
-        console.print("[dim]Use 'rg asana sections' to see available sections[/dim]")
+        console.print("[dim]Use 'rgt asana sections' to see available sections[/dim]")
         raise typer.Exit(1)
 
 

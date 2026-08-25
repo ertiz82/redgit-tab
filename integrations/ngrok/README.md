@@ -17,7 +17,7 @@ brew install ngrok  # macOS
 # or download from https://ngrok.com/download
 
 # Install the integration
-rg install ngrok
+rgt install ngrok
 ```
 
 ## Configuration
@@ -33,16 +33,16 @@ Get your auth token from: https://dashboard.ngrok.com/get-started/your-authtoken
 
 ```bash
 # Start a tunnel
-rg tunnel start 8080
+rgt tunnel start 8080
 
 # Check status
-rg tunnel status
+rgt tunnel status
 
 # Stop the tunnel
-rg tunnel stop
+rgt tunnel stop
 
 # Get the public URL
-rg tunnel url
+rgt tunnel url
 ```
 
 ## Notes

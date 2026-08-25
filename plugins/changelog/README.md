@@ -15,7 +15,7 @@ AI-powered changelog generation from git commits with smart deduplication and co
 ## Installation
 
 ```bash
-rg install changelog
+rgt install changelog
 ```
 
 ## Commands
@@ -24,38 +24,38 @@ rg install changelog
 
 ```bash
 # Generate for current version (auto-detects latest tag)
-rg changelog generate
+rgt changelog generate
 
 # Generate for specific version
-rg changelog generate -v 1.2.0
+rgt changelog generate -v 1.2.0
 
 # Generate from a specific tag
-rg changelog generate -v 1.2.0 -f v1.1.0
+rgt changelog generate -v 1.2.0 -f v1.1.0
 
 # Generate from all commits
-rg changelog generate -v 1.0.0 -f ""
+rgt changelog generate -v 1.0.0 -f ""
 
 # Skip AI summary
-rg changelog generate --no-ai
+rgt changelog generate --no-ai
 
 # Don't update main CHANGELOG.md
-rg changelog generate --no-update-main
+rgt changelog generate --no-update-main
 ```
 
 ### Show Changelog
 
 ```bash
 # Show latest changelog
-rg changelog show
+rgt changelog show
 
 # Show specific version
-rg changelog show -v 1.2.0
+rgt changelog show -v 1.2.0
 ```
 
 ### List Changelogs
 
 ```bash
-rg changelog list
+rgt changelog list
 ```
 
 ## Configuration
@@ -150,7 +150,7 @@ Works seamlessly with the version plugin:
 
 ```bash
 # Release workflow
-rg version release minor   # Bumps version and generates changelog
+rgt version release minor   # Bumps version and generates changelog
 ```
 
 ## License

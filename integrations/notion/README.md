@@ -13,7 +13,7 @@ Use Notion databases as task boards for your development workflow.
 ## Installation
 
 ```bash
-rg install notion
+rgt install notion
 ```
 
 ## Setup
@@ -53,32 +53,32 @@ Your Notion database should have:
 
 ```bash
 # List databases
-rg notion databases
+rgt notion databases
 
 # List my tasks
-rg notion issues
+rgt notion issues
 
 # List all tasks
-rg notion issues --all
+rgt notion issues --all
 
 # Show team members
-rg notion team
+rgt notion team
 
 # Create task
-rg notion create "Fix login bug"
-rg notion create "Add feature" --desc "Details..." --points 3
+rgt notion create "Fix login bug"
+rgt notion create "Add feature" --desc "Details..." --points 3
 
 # Assign task
-rg notion assign NOTION-abc123 "John"
+rgt notion assign NOTION-abc123 "John"
 
 # Unassign
-rg notion unassign NOTION-abc123
+rgt notion unassign NOTION-abc123
 
 # Search
-rg notion search "login"
+rgt notion search "login"
 
 # Status
-rg notion status
+rgt notion status
 ```
 
 ## How It Works

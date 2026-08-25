@@ -2,14 +2,14 @@
 Version Plugin - Semantic versioning management for projects.
 
 Commands:
-    rg version init          - Initialize versioning, ask for starting version
-    rg version show          - Show current version
-    rg version release patch - Bump patch version (0.1.0 -> 0.1.1)
-    rg version release minor - Bump minor version (0.1.1 -> 0.2.0)
-    rg version release major - Bump major version (0.2.0 -> 1.0.0)
+    rgt version init          - Initialize versioning, ask for starting version
+    rgt version show          - Show current version
+    rgt version release patch - Bump patch version (0.1.0 -> 0.1.1)
+    rgt version release minor - Bump minor version (0.1.1 -> 0.2.0)
+    rgt version release major - Bump major version (0.2.0 -> 1.0.0)
 
 Also available as shortcuts:
-    rg release patch/minor/major
+    rgt release patch/minor/major
 """
 
 import re

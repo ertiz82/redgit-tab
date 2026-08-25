@@ -38,8 +38,8 @@
     }
   ],
   "post_install": [
-    "Run 'rg gitlab status' to verify connection",
-    "Run 'rg gitlab projects' to list your projects"
+    "Run 'rgt gitlab status' to verify connection",
+    "Run 'rgt gitlab projects' to list your projects"
   ],
   "links": {
     "tokens": "https://gitlab.com/-/profile/personal_access_tokens",

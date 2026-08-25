@@ -36,7 +36,7 @@
     }
   ],
   "post_install": [
-    "Test with 'rg notify \"Hello from RedGit!\"'",
+    "Test with 'rgt notify \"Hello from RedGit!\"'",
     "Rocket.Chat webhook is ready for notifications"
   ],
   "links": {

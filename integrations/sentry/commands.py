@@ -2,12 +2,12 @@
 Sentry CLI commands - Error tracking and monitoring.
 
 Commands:
-- rg sentry list      : List recent errors
-- rg sentry show      : Show error details
-- rg sentry link      : Link commit to error
-- rg sentry resolve   : Resolve an error
-- rg sentry status    : Show project error statistics
-- rg sentry releases  : List recent releases
+- rgt sentry list      : List recent errors
+- rgt sentry show      : Show error details
+- rgt sentry link      : Link commit to error
+- rgt sentry resolve   : Resolve an error
+- rgt sentry status    : Show project error statistics
+- rgt sentry releases  : List recent releases
 """
 
 import typer
@@ -40,7 +40,7 @@ def _get_sentry():
 
     if not sentry:
         console.print("[red]Sentry integration not configured.[/red]")
-        console.print("[dim]Run 'rg install sentry' to set up[/dim]")
+        console.print("[dim]Run 'rgt install sentry' to set up[/dim]")
         raise typer.Exit(1)
 
     return sentry

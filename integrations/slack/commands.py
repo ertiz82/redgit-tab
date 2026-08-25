@@ -1,7 +1,7 @@
 """
 CLI commands for Slack integration.
 
-Usage: rg slack <command>
+Usage: rgt slack <command>
 """
 
 import typer
@@ -20,7 +20,7 @@ def status_cmd():
 
     if not integration_config.get("enabled"):
         typer.secho("❌ Slack integration is not enabled.", fg=typer.colors.RED)
-        typer.echo("   Run: rg integration install slack")
+        typer.echo("   Run: rgt integration install slack")
         raise typer.Exit(1)
 
     integration = load_integration_by_name("slack", integration_config)
@@ -57,7 +57,7 @@ def test_cmd(
 
     if not integration or not integration.enabled:
         typer.secho("❌ Slack integration is not configured.", fg=typer.colors.RED)
-        typer.echo("   Run: rg integration install slack")
+        typer.echo("   Run: rgt integration install slack")
         raise typer.Exit(1)
 
     typer.echo(f"Sending test message to Slack...")

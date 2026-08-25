@@ -14,7 +14,7 @@ Expose local ports to the internet via [serveo.net](https://serveo.net).
 ```bash
 # No external tool installation needed!
 # Just install the integration
-rg install serveo
+rgt install serveo
 ```
 
 ## Configuration
@@ -27,13 +27,13 @@ rg install serveo
 
 ```bash
 # Start a tunnel
-rg tunnel start 8080
+rgt tunnel start 8080
 
 # Check status
-rg tunnel status
+rgt tunnel status
 
 # Stop the tunnel
-rg tunnel stop
+rgt tunnel stop
 ```
 
 ## Manual Usage

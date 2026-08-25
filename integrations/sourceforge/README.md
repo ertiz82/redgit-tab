@@ -21,7 +21,7 @@ Pull requests must be created through the web interface.
 ## Installation
 
 ```bash
-rg install sourceforge
+rgt install sourceforge
 ```
 
 ## Setup
@@ -52,30 +52,30 @@ active:
 
 ```bash
 # Show connection status
-rg sourceforge status
+rgt sourceforge status
 
 # Show repository info
-rg sourceforge info
+rgt sourceforge info
 
 # List branches
-rg sourceforge branches
+rgt sourceforge branches
 ```
 
 ### Git Operations
 
 ```bash
 # Push current branch
-rg sourceforge push
+rgt sourceforge push
 
 # Fetch from remote
-rg sourceforge fetch
+rgt sourceforge fetch
 ```
 
 ### Pull Requests
 
 ```bash
 # Open merge request page (web browser)
-rg sourceforge pr "Feature title"
+rgt sourceforge pr "Feature title"
 ```
 
 Note: SourceForge merge requests are created through the web interface.

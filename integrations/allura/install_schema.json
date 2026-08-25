@@ -45,7 +45,7 @@
     }
   ],
   "post_install": [
-    "Run 'rg allura status' to verify connection",
+    "Run 'rgt allura status' to verify connection",
     "Bearer token is needed for API write operations"
   ],
   "links": {

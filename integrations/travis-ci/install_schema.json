@@ -31,8 +31,8 @@
     }
   ],
   "post_install": [
-    "Run 'rg travis-ci status' to see build status",
-    "Run 'rg travis-ci builds' to list builds"
+    "Run 'rgt travis-ci status' to see build status",
+    "Run 'rgt travis-ci builds' to list builds"
   ],
   "links": {
     "tokens": "https://app.travis-ci.com/account/preferences",

@@ -2,9 +2,9 @@
 Travis CI CLI commands for RedGit.
 
 Commands:
-- rg travis-ci status : Show status overview
-- rg travis-ci builds : List builds
-- rg travis-ci trigger: Trigger a build
+- rgt travis-ci status : Show status overview
+- rgt travis-ci builds : List builds
+- rgt travis-ci trigger: Trigger a build
 """
 
 import typer
@@ -34,7 +34,7 @@ def _get_travis():
 
     if not travis:
         console.print("[red]Travis CI integration not configured.[/red]")
-        console.print("[dim]Run 'rg install travis-ci' to set up[/dim]")
+        console.print("[dim]Run 'rgt install travis-ci' to set up[/dim]")
         raise typer.Exit(1)
 
     return travis

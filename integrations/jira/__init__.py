@@ -78,8 +78,8 @@ class JiraIntegration(TaskManagementBase):
 
     # Default status mappings (can be overridden in config)
     # - todo: Initial status for new issues
-    # - after_propose: Status after `rg propose` (started working)
-    # - after_push: Status after `rg push` (completed)
+    # - after_propose: Status after `rgt propose` (started working)
+    # - after_push: Status after `rgt push` (completed)
     DEFAULT_STATUS_MAP = {
         "todo": ["To Do", "Open", "Backlog"],
         "after_propose": ["In Progress", "In Development", "In Review", "Devam Ediyor"],
@@ -126,9 +126,9 @@ class JiraIntegration(TaskManagementBase):
                 transition_strategy: "auto"
                 # Status mappings - which Jira statuses to use:
                 statuses:
-                  # after_propose: Where to move issues after `rg propose`
+                  # after_propose: Where to move issues after `rgt propose`
                   after_propose: ["In Progress", "Devam Ediyor"]
-                  # after_push: Where to move issues after `rg push`
+                  # after_push: Where to move issues after `rgt push`
                   after_push: ["Done", "Tamamlandı", "Resolved"]
         """
         self.site = config.get("site", "").rstrip("/")

@@ -13,7 +13,7 @@ Code hosting with PRs, branches, and repository management.
 ## Installation
 
 ```bash
-rg install bitbucket
+rgt install bitbucket
 ```
 
 ## Setup
@@ -48,42 +48,42 @@ active:
 
 ```bash
 # Show connection status
-rg bitbucket status
+rgt bitbucket status
 
 # List workspaces
-rg bitbucket workspaces
+rgt bitbucket workspaces
 
 # List repos in workspace
-rg bitbucket repos
+rgt bitbucket repos
 
 # Show repo info
-rg bitbucket info
+rgt bitbucket info
 ```
 
 ### Pull Requests
 
 ```bash
 # List open PRs
-rg bitbucket prs
+rgt bitbucket prs
 
 # List all PRs
-rg bitbucket prs --state all
+rgt bitbucket prs --state all
 
 # Create PR from current branch
-rg bitbucket pr "Add new feature"
+rgt bitbucket pr "Add new feature"
 
 # Merge PR
-rg bitbucket merge 123
+rgt bitbucket merge 123
 
 # Decline PR
-rg bitbucket decline 123
+rgt bitbucket decline 123
 ```
 
 ### Branches
 
 ```bash
 # List branches
-rg bitbucket branches
+rgt bitbucket branches
 ```
 
 ## Auto-Detection
